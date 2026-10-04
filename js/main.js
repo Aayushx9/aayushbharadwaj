@@ -29,23 +29,81 @@
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 
   const visualTemplates = {
-    anomaly: `<div class="visual-chart"><span class="signal-line"></span><span class="threshold"></span><span class="anomaly-window"></span><span class="axis-x"></span><span class="axis-y"></span></div>`,
-    chart: `<div class="visual-chart"><span class="axis-x"></span><span class="axis-y"></span><i class="dot"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i><span class="trend"></span><span class="threshold"></span></div>`,
-    evaluation: `<div class="eval-grid"><div class="trace-panel"><span class="trace-label">BEHAVIOR TRACE</span><span class="trace-line"></span><span class="trace-line"></span><span class="trace-line"></span><span class="trace-line"></span></div><div class="score-panel"><span class="trace-label">EVIDENCE</span><div class="score-ring"><span>EV</span></div><div class="judgment-bars"><i></i><i></i><i></i><i></i><i></i></div></div></div>`,
-    fraud: `<div class="radar"><span class="radar-shape"></span><i class="radar-dot"></i><i class="radar-dot"></i><i class="radar-dot"></i></div>`,
-    network: `<div class="network-map"><i class="network-node">AI</i><i class="network-node">01</i><i class="network-node">10</i><i class="network-node">01</i><i class="network-node">10</i></div>`,
+    anomaly: `<div class="sev">
+      <div class="sev-plot">
+        <div class="sev-col"><span class="sev-count">642</span><i class="sev-bar low" style="--h:62%"></i><span class="sev-name">LOW</span><span class="sev-band">0-25</span></div>
+        <div class="sev-col"><span class="sev-count">1,031</span><i class="sev-bar mid" style="--h:100%"></i><span class="sev-name">MEDIUM</span><span class="sev-band">25-50</span></div>
+        <div class="sev-col"><span class="sev-count">719</span><i class="sev-bar high" style="--h:70%"></i><span class="sev-name">HIGH</span><span class="sev-band">50-75</span></div>
+        <div class="sev-col"><span class="sev-count">589</span><i class="sev-bar crit" style="--h:57%"></i><span class="sev-name">CRITICAL</span><span class="sev-band">75-100</span></div>
+      </div>
+      <span class="sev-axis-y">WINDOWS</span>
+      <span class="sev-axis-x">LOGIQ SCORE BAND &middot; 2,981 WINDOWS SCORED</span>
+    </div>`,
+    chart: `<div class="cm">
+      <div class="cm-axis"><span></span><span class="cm-span">PREDICTED</span><span></span></div>
+      <div class="cm-grid">
+        <span class="cm-corner">ACTUAL</span><span class="cm-head">Non-Hit</span><span class="cm-head">Hit</span>
+        <span class="cm-row">Non-Hit</span><b class="cm-cell ok">619</b><b class="cm-cell miss">381</b>
+        <span class="cm-row">Hit</span><b class="cm-cell miss">269</b><b class="cm-cell ok">731</b>
+      </div>
+      <span class="cm-foot">2,000-SONG TEST SET &middot; ACCURACY 67.5% &middot; HIT-CLASS RECALL 73%</span>
+    </div>`,
+    evaluation: `<div class="ef">
+      <div class="ef-band"><span class="ef-tag">AGENT</span><span class="ef-body"><b>INSPECT CSV</b><i>&rarr;</i><b>REASON</b><i>&rarr;</i><b>GENERATE CODE</b><i>&rarr;</i><b>EXECUTE</b><em>AST-VALIDATED</em></span></div>
+      <div class="ef-band"><span class="ef-tag">EVIDENCE</span><span class="ef-body">ANSWER + EVIDENCE + JSON TRACE</span></div>
+      <div class="ef-band"><span class="ef-tag">EVALUATOR</span><span class="ef-body ef-dims"><em>NUMERICAL</em><em>DATA GROUNDING</em><em>METHOD</em><em>COMPLETENESS</em><em>HALLUCINATION</em></span></div>
+      <div class="ef-band"><span class="ef-tag">PASS GATE</span><span class="ef-body">MEAN OF THE 5 DIMENSIONS AT 0.70 OR ABOVE</span></div>
+      <div class="ef-band"><span class="ef-tag">BENCHMARK</span><span class="ef-body">8 CONTROLLED CASES &middot; ONE INJECTED ERROR EACH &middot; GROUND-TRUTH LABELS</span></div>
+    </div>`,
+    fraud: `<div class="pr">
+      <div class="pr-block"><span class="pr-class real">REAL POSTING</span><div class="pr-metrics"><span class="pr-line"><em class="pr-lab">PRECISION</em><span class="pr-bar"><i class="real" style="--w:.99"></i></span><b>0.99</b></span><span class="pr-line"><em class="pr-lab">RECALL</em><span class="pr-bar"><i class="real" style="--w:.96"></i></span><b>0.96</b></span></div></div>
+      <div class="pr-block"><span class="pr-class fake">FRAUDULENT</span><div class="pr-metrics"><span class="pr-line"><em class="pr-lab">PRECISION</em><span class="pr-bar"><i class="fake" style="--w:.53"></i></span><b>0.53</b></span><span class="pr-line"><em class="pr-lab">RECALL</em><span class="pr-bar"><i class="fake" style="--w:.86"></i></span><b>0.86</b></span></div></div>
+      <span class="pr-foot">BEHAVIORAL MODEL &middot; 3,576 HELD-OUT POSTINGS &middot; 4.8% FRAUD RATE</span>
+    </div>`,
+    network: `<div class="fb">
+      <div class="fb-panel"><span class="fb-head">TOP-N EXPOSURE</span><div class="fb-strip"><i></i><i></i><i></i><i></i><i></i></div><span class="fb-foot">ONE CLUSTER DOMINATES</span></div>
+      <span class="fb-arrow"></span>
+      <div class="fb-panel"><span class="fb-head">FAIRNESS-AWARE RANKING</span><div class="fb-strip spread"><i></i><i></i><i></i><i></i><i></i></div><span class="fb-foot">EXPOSURE SPREAD ACROSS CLUSTERS</span></div>
+    </div>`,
     mastery: `<div class="mastery-chart"><span class="mastery-axis-x"></span><span class="mastery-axis-y"></span><span class="mastery-curve"></span><i class="mastery-point"></i><i class="mastery-point"></i><i class="mastery-point"></i><span class="mastery-label">POSTERIOR</span><span class="mastery-label">MASTERY</span></div>`,
-    regression: `<div class="regression-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="regression-fit"></span>`,
-    audit: `<div class="audit-matrix"><i class="audit-cell"></i><i class="audit-cell hot"></i><i class="audit-cell"></i><i class="audit-cell"></i><i class="audit-cell hot"></i><i class="audit-cell"></i><i class="audit-cell"></i><i class="audit-cell hot"></i><i class="audit-cell"></i><i class="audit-cell hot"></i><i class="audit-cell"></i><i class="audit-cell"></i><i class="audit-cell hot"></i><i class="audit-cell"></i><i class="audit-cell"></i></div><span class="audit-score">MI</span>`,
+    regression: `<div class="r2">
+      <div class="r2-plot">
+        <div class="r2-col"><i class="r2-bar" style="--v:0"></i><span class="r2-val">0.000</span></div>
+        <div class="r2-col"><i class="r2-bar" style="--v:.94"></i><span class="r2-val">0.576</span></div>
+        <div class="r2-col"><i class="r2-bar" style="--v:.95"></i><span class="r2-val">0.582</span></div>
+        <div class="r2-col"><i class="r2-bar" style="--v:.95"></i><span class="r2-val">0.584</span></div>
+        <div class="r2-col"><i class="r2-bar" style="--v:.95"></i><span class="r2-val">0.584</span></div>
+        <div class="r2-col"><i class="r2-bar full" style="--v:1"></i><span class="r2-val">0.612</span></div>
+      </div>
+      <span class="r2-foot">MODEL R&sup2; &middot; DS1 n = 751</span>
+    </div>`,
+    audit: `<div class="ax">
+      <div class="ax-row"><span class="ax-step">CAPTURE FLOWS</span><i>&rarr;</i><span class="ax-step">CLASSIFY DARK PATTERNS</span><i>&rarr;</i><span class="ax-step">SCORE SEVERITY</span></div>
+      <div class="ax-meta"><span>DATA COLLECTION PRACTICES</span><span>NLP CLASSIFICATION</span><span>FTC / EU DSA CATEGORIES</span><span>BENCHMARKED</span></div>
+    </div>`,
     schema: `<div class="schema-diagram"><div class="schema-table"><strong>USERS</strong><span class="schema-line"></span><span class="schema-line"></span><span class="schema-line"></span></div><div class="schema-table"><strong>ORDERS</strong><span class="schema-line"></span><span class="schema-line"></span><span class="schema-line"></span></div><div class="schema-table"><strong>ITEMS</strong><span class="schema-line"></span><span class="schema-line"></span><span class="schema-line"></span></div><span class="schema-connector"></span><span class="schema-arrow">SQL DDL ↗</span></div>`,
     orbit: `<div class="orbit-system"><span class="orbit-ring"></span><span class="orbit-ring"></span><span class="orbit-ring"></span><span class="orbit-core"></span><i class="orbit-moon"></i></div>`,
     cosmos: `<div class="orbit-system"><span class="orbit-ring"></span><span class="orbit-ring"></span><span class="orbit-ring"></span><span class="orbit-core"></span><i class="orbit-moon"></i></div>`,
     statistics: `<div class="stat-grid"></div><span class="stat-wave"></span>`,
-    spectrum: `<div class="stat-grid"></div><span class="stat-wave"></span>`,
+    spectrum: `<div class="sp">
+      <div class="sp-side"><span class="sp-wave noisy"></span><span class="sp-cap">NOISY INPUT</span></div>
+      <span class="sp-mid">ENHANCE</span>
+      <div class="sp-side"><span class="sp-wave clean"></span><span class="sp-cap">ENHANCED OUTPUT</span></div>
+    </div>`,
     methods: `<div class="method-lines"><span></span><span></span><span></span><span></span></div>`,
     equations: `<div class="method-lines"><span></span><span></span><span></span><span></span></div>`,
-    field: `<div class="field-grid"></div><span class="field-wave"></span>`,
-    nfl: `<div class="field"><span class="field-midline"></span><span class="field-circle"></span><i class="play-dot"></i><i class="play-dot"></i><i class="play-dot"></i><i class="play-dot"></i><span class="play-path"></span></div>`
+    field: `<div class="ss">
+      <div class="ss-track"><span class="ss-tick"></span><span class="ss-tick"></span><span class="ss-tick"></span><span class="ss-tick cut"></span><span class="ss-tick"></span><span class="ss-tick"></span><span class="ss-tick"></span><span class="ss-tick"></span><span class="ss-tick"></span>
+        <span class="ss-seg first"></span><span class="ss-seg second"></span>
+      </div>
+      <div class="ss-legend"><span>FRAMES</span><span>SCENE CUT</span><span>SEGMENTS</span></div>
+      <span class="ss-foot">CLIP LABELS &rarr; SUMMARY</span>
+    </div>`,
+    nfl: `<div class="wf">
+      <div class="wf-feats"><span>TOTAL YARDS</span><span>TURNOVERS</span><span>POSSESSION</span><span>PENALTIES</span><span>TEMPERATURE</span><span>ROOF / SNOW</span></div>
+      <span class="wf-arrow"></span>
+      <div class="wf-out">WIN<br>PROBABILITY</div>
+    </div>`
   };
 
   const escapeHTML = (value = "") =>

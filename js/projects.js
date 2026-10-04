@@ -32,7 +32,7 @@ window.PORTFOLIO_PROJECTS = Object.freeze([
     category: "Machine Learning / AI Engineering / Data Intelligence",
     categories: ["machine-learning", "data-science", "ai-agents"],
     description: "Cloud-native anomaly detection for distributed microservice logs using a semi-supervised two-layer LSTM autoencoder, with a FastAPI inference service and containerized deployment.",
-    metric: { value: "> 0.90", label: "ROC-AUC" },
+    metric: { value: "0.77", label: "ROC-AUC" },
     tags: ["LSTM Autoencoder", "Anomaly Detection", "Distributed Logs", "FastAPI REST", "Docker", "Kubernetes"],
     github: "https://github.com/Aayushx9/LogIQ-anomaly-detection",
     visual: "anomaly",
@@ -40,7 +40,7 @@ window.PORTFOLIO_PROJECTS = Object.freeze([
       problem: "Detect anomalous patterns in distributed microservice log data.",
       approach: "Train a two-layer LSTM autoencoder semi-supervised on distributed microservice logs, then serve anomaly detection through a FastAPI REST inference service with Docker and Kubernetes manifests.",
       technology: ["2-layer LSTM Autoencoder", "Semi-supervised Learning", "Distributed Microservice Logs", "FastAPI REST", "Docker", "Kubernetes"],
-      results: ["ROC-AUC > 0.90"],
+      results: ["ROC-AUC 0.77", "2,981 windows scored", "589 critical anomalies"],
       takeaway: "The project connects sequence modeling, telemetry analysis, API serving, and container orchestration."
     }
   },
@@ -72,7 +72,7 @@ window.PORTFOLIO_PROJECTS = Object.freeze([
     category: "Machine Learning / NLP / Fraud Detection",
     categories: ["machine-learning", "data-analysis", "data-science"],
     description: "Fraudulent job-posting detection using 18 behavioral features, TF-IDF NLP features, and an interpretable XGBoost classifier.",
-    metric: { value: "87%", label: "held-out accuracy" },
+    metric: { value: "0.96", label: "held-out accuracy" },
     tags: ["NLP", "18 Behavioral Features", "TF-IDF", "XGBoost", "SHAP", "Gradio"],
     github: "https://github.com/Aayushx9/GhostHunt-Jobs",
     visual: "fraud",
@@ -80,7 +80,7 @@ window.PORTFOLIO_PROJECTS = Object.freeze([
       problem: "Detect fraudulent job postings from posting behavior and text.",
       approach: "Combine 18 behavioral features with TF-IDF NLP features in an XGBoost classification workflow, apply SHAP for per-prediction interpretability, and deploy a live Gradio scoring interface.",
       technology: ["Behavioral Features", "TF-IDF", "XGBoost", "SHAP", "Gradio"],
-      results: ["87% held-out accuracy"],
+      results: ["0.96 held-out accuracy", "86% recall on the fraudulent class", "0.974 ROC-AUC, behavioral model"],
       takeaway: "Behavioral and textual signals work together in an applied fraud-detection system."
     }
   },

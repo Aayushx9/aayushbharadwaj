@@ -1587,3 +1587,166 @@ body {
   .foundation-actions { grid-column: 3; grid-row: 2; }
 }
 
+
+/* ==========================================================================
+   Project visual clarity pass.
+   Every figure below is labelled, and every number is taken from the
+   project's own published results. Nothing is decorative or unexplained.
+   Featured cards get the roomy layouts; explorer strips stay compact.
+   ========================================================================== */
+
+/* Shared label language for the new visuals */
+.ef-tag, .ef-body b, .ef-body em, .ef-dims em, .cm-head, .cm-corner, .cm-row, .cm-foot,
+.sev-axis-y, .sev-axis-x, .sev-name, .sev-band, .pr-class, .pr-lab, .pr-foot,
+.fb-head, .fb-foot, .ax-step, .ax-meta span, .r2-val, .r2-foot, .sp-cap, .sp-mid,
+.wf-out, .ss-legend span, .ss-foot {
+  font-family: var(--font-display);
+  letter-spacing: .1em;
+}
+
+/* ---------------------------------------------- Honda: evaluation workflow */
+.visual-evaluation .ef { position: absolute; inset: 15% 7% 13%; display: flex; flex-direction: column; justify-content: center; gap: 9px; }
+.ef-band { display: grid; grid-template-columns: 88px minmax(0, 1fr); gap: 12px; align-items: center; padding: 11px 13px; border: 1px solid rgba(137, 169, 226, .16); border-radius: 9px; background: rgba(12, 23, 42, .74); }
+.ef-tag { color: var(--cyan); font-size: 10px; font-weight: 650; }
+.ef-body { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; color: #b7c4d6; font-size: 11px; letter-spacing: .04em; line-height: 1.5; }
+.ef-body b { padding: 3px 7px; border: 1px solid rgba(122, 167, 255, .26); border-radius: 5px; background: rgba(122, 167, 255, .07); color: #dbe5f4; font-size: 10px; font-weight: 600; white-space: nowrap; }
+.ef-body i { margin: 0 6px; color: var(--cyan); font-style: normal; }
+.ef-body em { margin-left: 8px; color: #7f8ea4; font-size: 9px; font-style: normal; }
+.ef-dims { display: flex; flex-wrap: wrap; gap: 6px; }
+.ef-dims em { margin: 0; padding: 4px 7px; border: 1px solid rgba(114, 230, 177, .24); border-radius: 5px; background: rgba(114, 230, 177, .06); color: #a9d9c4; font-size: 9px; }
+
+/* ------------------------------------- Will It Chart: real confusion matrix */
+.visual-chart .cm { position: absolute; inset: 16% 9% 14%; display: flex; flex-direction: column; gap: 8px; }
+.cm-axis, .cm-grid { display: grid; grid-template-columns: 76px repeat(2, minmax(0, 1fr)); }
+.cm-span { grid-column: 2 / span 2; color: #66768c; font-size: 9px; letter-spacing: .12em; text-align: center; }
+.cm-grid { flex: 1; grid-template-rows: auto minmax(0, 1fr) minmax(0, 1fr); gap: 7px 8px; }
+.cm-corner { display: flex; align-items: end; padding-bottom: 3px; color: #66768c; font-size: 9px; letter-spacing: .12em; }
+.cm-head { color: #8595ab; font-size: 10px; letter-spacing: .06em; text-align: center; }
+.cm-row { display: flex; align-items: center; justify-content: end; padding-right: 6px; color: #8595ab; font-size: 10px; letter-spacing: .04em; }
+.cm-cell { display: grid; min-height: 54px; place-items: center; border: 1px solid rgba(137, 169, 226, .16); border-radius: 8px; font-family: var(--font-display); font-size: 22px; font-weight: 600; }
+.cm-cell.ok { border-color: rgba(103, 232, 249, .34); background: rgba(103, 232, 249, .09); color: #d8f2fa; }
+.cm-cell.miss { border-color: rgba(195, 75, 104, .28); background: rgba(195, 75, 104, .08); color: #e7b9c6; }
+.cm-foot { color: #66768c; font-size: 9px; letter-spacing: .08em; text-align: center; }
+
+/* -------------------------------------- LogIQ: real severity distribution */
+.visual-anomaly .sev { position: absolute; inset: 17% 9% 15%; display: flex; flex-direction: column; }
+.sev-plot { display: flex; flex: 1; align-items: end; gap: 10px; border-bottom: 1px solid #2a3650; }
+.sev-col { display: flex; flex: 1; height: 100%; flex-direction: column; align-items: center; justify-content: end; }
+.sev-count { margin-bottom: 6px; color: #cbd7e6; font-family: var(--font-display); font-size: 11px; }
+.sev-bar { width: 100%; height: var(--h); border-radius: 4px 4px 0 0; }
+.sev-bar.low { background: linear-gradient(rgba(122, 167, 255, .85), rgba(122, 167, 255, .12)); }
+.sev-bar.mid { background: linear-gradient(rgba(155, 109, 255, .85), rgba(155, 109, 255, .12)); }
+.sev-bar.high { background: linear-gradient(rgba(214, 74, 163, .85), rgba(214, 74, 163, .12)); }
+.sev-bar.crit { background: linear-gradient(rgba(240, 90, 134, .9), rgba(240, 90, 134, .14)); box-shadow: 0 0 18px rgba(217, 47, 99, .22); }
+.sev-name { margin-top: 8px; color: #93a3b8; font-size: 10px; letter-spacing: .1em; }
+.sev-band { margin-top: 2px; color: #5f6e84; font-size: 9px; letter-spacing: .06em; }
+.sev-axis-y { position: absolute; top: 8px; left: 0; color: #5f6e84; font-size: 9px; }
+.sev-axis-x { margin-top: 9px; color: #66768c; font-size: 9px; letter-spacing: .08em; text-align: center; }
+
+/* ---------------------------------- GhostHunt: real per-class precision and recall */
+.visual-fraud .pr { position: absolute; inset: 18% 9% 16%; display: flex; flex-direction: column; justify-content: center; gap: 16px; }
+.pr-block { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 14px; align-items: center; }
+.pr-class { padding: 6px 8px; border: 1px solid rgba(137, 169, 226, .18); border-radius: 6px; font-size: 9px; letter-spacing: .08em; text-align: center; }
+.pr-class.real { border-color: rgba(114, 230, 177, .3); background: rgba(114, 230, 177, .07); color: #a9d9c4; }
+.pr-class.fake { border-color: rgba(240, 90, 134, .32); background: rgba(240, 90, 134, .08); color: #ecb3c3; }
+.pr-metrics { display: grid; gap: 9px; }
+.pr-line { display: grid; grid-template-columns: 60px minmax(0, 1fr) 32px; gap: 9px; align-items: center; }
+.pr-lab { color: #7b8ba1; font-size: 9px; font-style: normal; letter-spacing: .08em; }
+.pr-bar { height: 7px; border-radius: 4px; background: rgba(137, 169, 226, .12); }
+.pr-bar i { display: block; width: calc(var(--w) * 100%); height: 100%; border-radius: 4px; }
+.pr-bar i.real { background: linear-gradient(90deg, rgba(114, 230, 177, .9), rgba(114, 230, 177, .35)); }
+.pr-bar i.fake { background: linear-gradient(90deg, rgba(240, 90, 134, .9), rgba(240, 90, 134, .35)); }
+.pr-line b { color: #dce6f3; font-family: var(--font-display); font-size: 12px; font-weight: 550; text-align: right; }
+.pr-foot { color: #66768c; font-size: 9px; letter-spacing: .08em; text-align: center; }
+
+/* -------------------------------- BubbleBreak: what the fairness change actually alters */
+.visual-network .fb { position: absolute; inset: 18% 8% 16%; display: grid; grid-template-columns: minmax(0, 1fr) 40px minmax(0, 1fr); gap: 12px; align-items: center; }
+.fb-panel { display: flex; padding: 14px 12px; flex-direction: column; gap: 12px; border: 1px solid rgba(137, 169, 226, .16); border-radius: 10px; background: rgba(12, 23, 42, .72); }
+.fb-head { color: #93a3b8; font-size: 10px; letter-spacing: .1em; text-align: center; }
+.fb-strip { display: flex; gap: 6px; }
+.fb-strip i { flex: 1; height: 26px; border: 1px solid rgba(122, 167, 255, .34); border-radius: 4px; background: rgba(122, 167, 255, .16); }
+.fb-strip.spread i:nth-child(1) { border-color: rgba(103, 232, 249, .34); background: rgba(103, 232, 249, .16); }
+.fb-strip.spread i:nth-child(2) { border-color: rgba(155, 109, 255, .34); background: rgba(155, 109, 255, .16); }
+.fb-strip.spread i:nth-child(3) { border-color: rgba(114, 230, 177, .34); background: rgba(114, 230, 177, .16); }
+.fb-strip.spread i:nth-child(4) { border-color: rgba(240, 90, 134, .34); background: rgba(240, 90, 134, .16); }
+.fb-strip.spread i:nth-child(5) { border-color: rgba(214, 74, 163, .34); background: rgba(214, 74, 163, .16); }
+.fb-foot { color: #66768c; font-size: 9px; letter-spacing: .06em; text-align: center; }
+.fb-arrow { position: relative; height: 1px; background: linear-gradient(90deg, transparent, var(--cyan), transparent); }
+.fb-arrow::after { position: absolute; top: -4px; right: 0; border-top: 4px solid transparent; border-bottom: 4px solid transparent; border-left: 6px solid var(--cyan); content: ""; }
+
+/* ------------------------------------------------- UXposed: the audit pipeline */
+.visual-audit .ax { position: absolute; inset: 20% 8% 18%; display: flex; flex-direction: column; justify-content: center; gap: 18px; }
+.ax-row { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 10px; }
+.ax-step { padding: 10px 13px; border: 1px solid rgba(122, 167, 255, .24); border-radius: 7px; background: rgba(15, 26, 45, .7); color: #d3dced; font-size: 10px; letter-spacing: .08em; }
+.ax-row i { color: var(--cyan); font-style: normal; }
+.ax-meta { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; }
+.ax-meta span { padding: 5px 8px; border: 1px solid var(--line); border-radius: 5px; color: #7b8ba1; font-size: 9px; letter-spacing: .06em; }
+
+/* ------------------- GitHub popularity: real model R-squared ladder (explorer strip) */
+.visual-regression .r2 { position: absolute; inset: 24px 14px 14px; display: flex; flex-direction: column; }
+.r2-plot { display: flex; flex: 1; align-items: stretch; gap: 5px; border-bottom: 1px solid #2a3650; }
+.r2-col { position: relative; flex: 1; }
+.r2-bar { position: absolute; right: 14%; bottom: 2px; left: 14%; height: calc((100% - 13px) * var(--v)); min-height: 1px; border-radius: 3px 3px 0 0; background: linear-gradient(rgba(122, 167, 255, .8), rgba(122, 167, 255, .14)); }
+.r2-bar.full { background: linear-gradient(var(--cyan), rgba(103, 232, 249, .16)); box-shadow: 0 0 14px rgba(103, 232, 249, .18); }
+.r2-val { position: absolute; top: 0; left: 0; width: 100%; color: #a9b7c9; font-size: 9px; letter-spacing: 0; text-align: center; }
+.r2-foot { max-width: calc(100% - 96px); margin-top: 5px; color: #66768c; font-size: 9px; letter-spacing: .04em; text-align: left; }
+
+/* ------------------- CrispAI: schematic before and after, no invented audio numbers */
+.visual-spectrum .sp { position: absolute; inset: 22px 14px 18px; display: grid; grid-template-columns: minmax(0, 1fr) 46px minmax(0, 1fr); gap: 8px; align-items: center; }
+.sp-side { display: flex; min-width: 0; flex-direction: column; gap: 6px; }
+.sp-wave { position: relative; display: block; height: 42px; border-radius: 4px; background: rgba(137, 169, 226, .06); }
+.sp-wave.noisy { background: linear-gradient(rgba(240, 90, 134, .55), rgba(240, 90, 134, .16)); clip-path: polygon(0 48%, 3% 8%, 6% 62%, 9% 24%, 12% 86%, 15% 40%, 18% 12%, 21% 70%, 24% 30%, 27% 92%, 30% 18%, 33% 58%, 36% 34%, 39% 80%, 42% 14%, 45% 66%, 48% 26%, 51% 88%, 54% 38%, 57% 16%, 60% 74%, 63% 28%, 66% 84%, 69% 36%, 72% 20%, 75% 78%, 78% 32%, 81% 68%, 84% 22%, 87% 90%, 90% 40%, 93% 18%, 96% 72%, 100% 44%, 100% 58%, 96% 30%, 93% 82%, 90% 62%, 87% 12%, 84% 76%, 81% 34%, 78% 70%, 75% 24%, 72% 86%, 69% 66%, 66% 18%, 63% 74%, 60% 30%, 57% 88%, 54% 64%, 51% 14%, 48% 76%, 45% 38%, 42% 88%, 39% 22%, 36% 68%, 33% 42%, 30% 84%, 27% 10%, 24% 72%, 21% 32%, 18% 90%, 15% 62%, 12% 16%, 9% 78%, 6% 40%, 3% 94%, 0 54%); }
+.sp-wave.clean { background: linear-gradient(rgba(103, 232, 249, .5), rgba(103, 232, 249, .14)); clip-path: polygon(0 50%, 8% 26%, 16% 58%, 26% 22%, 38% 54%, 50% 18%, 62% 52%, 74% 24%, 84% 56%, 92% 30%, 100% 50%, 100% 56%, 92% 74%, 84% 48%, 74% 80%, 62% 52%, 50% 86%, 38% 50%, 26% 82%, 16% 46%, 8% 78%, 0 56%); }
+.sp-cap { color: #7b8ba1; font-size: 9px; letter-spacing: .08em; text-align: center; }
+.sp-mid { display: flex; flex-direction: column; gap: 4px; align-items: center; color: var(--cyan); font-size: 9px; letter-spacing: .08em; text-align: center; }
+.sp-mid::before { width: 100%; height: 1px; background: linear-gradient(90deg, transparent, var(--cyan), transparent); content: ""; }
+
+/* ------------------- NFL: the real predictor set behind the win model */
+.visual-nfl .wf { position: absolute; inset: 24px 14px 18px; display: grid; grid-template-columns: minmax(0, 1fr) 24px 86px; gap: 8px; align-items: center; }
+.wf-feats { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 6px; }
+.visual-nfl .wf-feats span { padding: 3px 4px; border: 1px solid rgba(122, 167, 255, .22); border-radius: 4px; background: rgba(15, 26, 45, .62); color: #9dadc2; font-family: var(--font-display); font-size: 9px; letter-spacing: .03em; text-align: center; white-space: nowrap; }
+.wf-arrow { height: 1px; background: linear-gradient(90deg, transparent, var(--cyan)); }
+.wf-out { padding: 8px 6px; border: 1px solid rgba(103, 232, 249, .3); border-radius: 6px; background: rgba(103, 232, 249, .07); color: #d8f2fa; font-size: 9px; letter-spacing: .06em; line-height: 1.5; text-align: center; }
+
+/* ------------------- SceneScript: sampled frames, a detected cut, grouped segments */
+.visual-field .ss { position: absolute; inset: 24px 14px 16px; display: flex; flex-direction: column; gap: 6px; }
+.ss-track { position: relative; flex: 1; min-height: 38px; }
+.ss-tick { position: absolute; bottom: 12px; width: 2px; height: 11px; background: rgba(122, 167, 255, .45); }
+.ss-tick:nth-child(1) { left: 2%; } .ss-tick:nth-child(2) { left: 13%; } .ss-tick:nth-child(3) { left: 24%; }
+.ss-tick:nth-child(4) { left: 37%; } .ss-tick:nth-child(5) { left: 48%; } .ss-tick:nth-child(6) { left: 59%; }
+.ss-tick:nth-child(7) { left: 70%; } .ss-tick:nth-child(8) { left: 81%; } .ss-tick:nth-child(9) { left: 92%; }
+.ss-tick.cut { bottom: 8px; height: 27px; background: var(--violet); box-shadow: 0 0 10px rgba(155, 109, 255, .5); }
+.ss-tick.cut::after { position: absolute; bottom: -4px; left: -1px; width: 4px; height: 4px; border-radius: 50%; background: var(--violet); content: ""; }
+.ss-seg { position: absolute; bottom: 0; height: 5px; border-radius: 3px; background: linear-gradient(90deg, rgba(103, 232, 249, .55), rgba(103, 232, 249, .16)); }
+.ss-seg.first { left: 2%; width: 33%; }
+.ss-seg.second { left: 39%; width: 59%; background: linear-gradient(90deg, rgba(155, 109, 255, .55), rgba(155, 109, 255, .16)); }
+.ss-legend { display: flex; max-width: calc(100% - 96px); flex-wrap: wrap; gap: 10px; }
+.ss-legend span { color: #66768c; font-size: 9px; letter-spacing: .06em; }
+.ss-foot { max-width: calc(100% - 96px); color: #66768c; font-size: 9px; letter-spacing: .04em; text-align: left; }
+
+
+/* Small-screen refinements for the labelled visuals: same content, tighter fit. */
+@media (max-width: 900px) {
+  .ef { inset: 11% 5% 9%; gap: 5px; }
+  .ef-band { grid-template-columns: 72px minmax(0, 1fr); gap: 7px; padding: 6px 8px; }
+  .ef-tag { font-size: 9px; }
+  .ef-body { font-size: 9px; }
+  .ef-body b { padding: 2px 5px; font-size: 9px; }
+  .ef-body i { margin: 0 3px; }
+  .ef-band:first-child .ef-body em { display: none; }
+  .ef-band:nth-child(5) { display: none; }
+  .ef-dims { gap: 4px; }
+  .ef-dims em { padding: 2px 5px; font-size: 9px; }
+
+  .fb { inset: 14% 6% 12%; grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  .fb-panel { padding: 10px 10px; gap: 8px; }
+  .fb-arrow { width: 1px; height: 26px; margin: 0 auto; background: linear-gradient(180deg, transparent, var(--cyan), transparent); }
+  .fb-arrow::after { top: auto; right: -4px; bottom: 0; border-top: 6px solid var(--cyan); border-right: 4px solid transparent; border-bottom: 0; border-left: 4px solid transparent; }
+
+  .ax-row { flex-direction: column; gap: 6px; }
+  .ax-row i { transform: rotate(90deg); }
+  .ax-step { padding: 8px 11px; font-size: 9px; }
+  .ax-meta { gap: 6px; }
+  .ax-meta span { padding: 4px 7px; font-size: 9px; }
+}
+
