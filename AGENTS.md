@@ -1,9 +1,12 @@
-# Static portfolio conventions
+# Portfolio rebuild conventions
 
-- This is a dependency-free GitHub Pages site: keep it to relative HTML/CSS/vanilla-JS paths and do not add a build step or package manager requirement.
-- Project cards and modal content are generated from `js/projects.js`; update that data rather than duplicating cards in `index.html`.
-- Keep supplied metrics, repository URLs, affiliations, dates, credentials, recognition, and research descriptions factual; omit a GitHub link when none is provided. Preserve the verified CSCI 5612 GitHub/live-site pair.
-- The homepage hierarchy is intentional: `tier: 1` is the exact six-project PRIMARY FEATURED WORK set; `tier: 2` is the secondary ML/AI/data-science explorer; `tier: 3` is the lower-priority scientific-foundations archive. Do not flatten these groups or add excluded projects.
-- The primary order is fixed: Honda Agent Evaluation, LogIQ, Will It Chart, GhostHunt, BubbleBreak, UXposed. The secondary list includes GitHub Repository Popularity, NFL Data Mining, Micro, DrawQuery, SceneScript, CrispAI, and CSCI 5612 Exoplanet Discovery & Habitability.
-- Internal asset paths must remain `./`-relative so project sites work under a repository subpath. The resume target is `assets/resume/Aayush_Bharadwaj_Resume.pdf`; the PDF is intentionally user-supplied.
-- Before publishing, inspect the rendered page at desktop and mobile widths, test filters/search/modal/mobile navigation, and search all text files for unfinished markers or unintended references. The three excluded-employer spellings must remain absent everywhere.
+- Keep the site static and GitHub Pages-compatible. Prefer the existing dependency-free HTML/CSS/vanilla-JavaScript architecture unless a later user instruction explicitly changes it.
+- `js/projects.js` is the single source of project content. Render every verified project in the default project index; do not add arbitrary tier limits, hidden archives, or “show more” cutoffs.
+- The current project collection has 19 entries. Re-check the inventory before changing it. Numerical Methods, Computational Physics, and PDEs are academic foundations in the toolkit, not standalone project cards unless supporting work is supplied.
+- Preserve each project's context and ownership. Clearly distinguish individual, team, coursework, thesis, and research work. Do not claim collaborator-maintained repositories as Aayush's independent work.
+- Use only verified links, technologies, dates, affiliations, results, and contributions. Keep evaluation context with metrics. Omit disputed numerical claims until they can be reconciled.
+- Keep homepage asset paths `./`-relative so the site works at `/aayushbharadwaj/`; custom 404 paths must resolve from that repository base even on nested invalid URLs. The resume target is `assets/resume/Aayush_Bharadwaj_Resume.pdf`; do not modify the supplied PDF.
+- Use authentic project media from the corresponding public repository with descriptive alt text and attribution. Label conceptual artwork as illustration; never present it as a product screenshot.
+- Do not remove project source material. Do not add projects explicitly excluded by the user or attribute a collaborator's project to Aayush.
+- The Pages workflow publishes the repository root. Do not deploy, push, or change repository settings unless explicitly authorized.
+- Before handoff, check JavaScript syntax and project-data invariants, internal asset paths, external links, unfinished markers, the complete project count, and the resume PDF hash. Inspect desktop and mobile rendering in a real browser when available; report clearly if browser tools are unavailable.

@@ -1,123 +1,73 @@
-# Aayush Bharadwaj: AI / ML Portfolio
+# Aayush Bharadwaj — AI, Data Science & Engineering
 
-A static, recruiter-facing portfolio focused on data science, data analysis, machine learning, applied AI, AI engineering, and AI agent evaluation, with computational physics and scientific computing as quantitative foundations.
+A static, editorial portfolio for AI/ML engineering, data science, software systems, research, and academic work. Its full project index keeps every project visible by default and supports search, category filters, accessible case-study dialogs, and per-project image galleries.
 
-The site has **no build step and no runtime dependencies**. It runs from `index.html` locally and deploys directly to GitHub Pages.
+## Design and implementation
 
-## Tech stack
+- Semantic HTML, CSS, and vanilla JavaScript; no package manager or build step.
+- Barlow and Barlow Condensed typography, charcoal surfaces, off-white text, and a restrained red accent, adapted from the visual language of Beyond the Grid.
+- Project content and gallery assets are centralized through `js/projects.js`; `js/projects-ui.js` renders the full index, case-study dialogs, and interactive galleries. `js/main.js` manages navigation and page-level interactions.
+- The first four projects are fixed as Benchmarking the Evaluation Layer, LogIQ, CSCI 5612 Exoplanet Discovery & Habitability, and Beyond the Grid. Search and filters preserve this source order.
+- Internal asset paths are relative and work under the GitHub Pages repository path.
+- Google Fonts are requested from Google Fonts. System fallbacks are defined in CSS.
 
-- Semantic HTML5
-- CSS3 with responsive layouts, subtle motion, and reduced-motion support
-- Vanilla JavaScript
-- GitHub Actions for Pages deployment
+## Project image galleries
 
-## Folder structure
-
-```text
-.
-├── index.html
-├── 404.html
-├── README.md
-├── AGENTS.md
-├── .gitignore
-├── .nojekyll
-├── css/
-│   ├── reset.css
-│   └── styles.css
-├── js/
-│   ├── projects.js
-│   └── main.js
-├── assets/
-│   ├── images/
-│   │   ├── projects/
-│   │   │   └── .gitkeep
-│   │   └── README.md
-│   ├── icons/
-│   │   └── README.md
-│   └── resume/
-│       ├── Aayush_Bharadwaj_Resume.pdf
-│       └── README.md
-└── .github/
-    └── workflows/
-        └── pages.yml
-```
+Select a project image to open its gallery. Use the previous/next buttons, thumbnail strip, left/right arrow keys, or a horizontal touch swipe. Escape closes the gallery and returns focus to the image that opened it. The gallery includes captions, image position, and a link to open the full-size local asset.
 
 ## Run locally
 
-Open `index.html` directly in a browser, or serve the directory locally:
+Open `index.html` in a browser, or serve the folder from its root:
 
-```bash
-python -m http.server 8000
+```powershell
+py -m http.server 8000
 ```
 
 Then visit `http://localhost:8000/`.
 
-## Update project data
+## Project content
 
-Project content lives in [`js/projects.js`](./js/projects.js). Each entry can include:
+The current project source contains 19 entries. Each entry includes a title, context, concise description, category, methods/technologies, contribution boundary, available links, and case-study content. Projects without a verified repository or demo remain in the index with an honest source note. Search covers the whole project record; filters work across the full collection.
 
-- `name`, `shortName`, `category`, and `description`
-- `categories` used by explorer filters
-- `metric`, `tags`, and optional `github` URL
-- `tier` controls homepage prominence: `1` for the six primary featured projects, `2` for secondary ML/AI/data-science projects, `3` for the scientific-foundations archive
-- `liveUrl` is optional and should only be used for a verified live project site
-- `visual` key for a generated CSS/SVG-style visual
-- `details` with any available `problem`, `approach`, `technology`, `results`, and `takeaway`
-- optional `image` and `imageAlt` fields for the primary project visual
+When updating a project:
 
-Do not add a GitHub URL unless the repository exists. The explorer automatically renders project cards and the details modal from this data.
+1. Edit `js/projects.js`, not a duplicated card in `index.html`.
+2. Verify ownership, role, methods, results, and links against the project repository, report, or supplied resume.
+3. Include evaluation context with metrics. Do not combine results from different model variants.
+4. Add genuine project screenshots or figures under `assets/images/projects/` and provide descriptive alt text and attribution.
+5. If the evidence is missing, omit the numerical claim and note the source limitation in the project's detail record.
 
-## Add screenshots
+### Project image sources
 
-See [`assets/images/README.md`](./assets/images/README.md) for the recommended filenames and dimensions. Add only screenshots that genuinely represent each project; the site automatically falls back to a generated technical visual when no image is defined or an image path is absent.
+The project image folder contains figures copied from the linked public project repositories, plus the supplied DrawQuery concept illustration. Source notes and captions are stored beside project content in `js/projects.js`. The Beyond the Grid figures credit F1DB (CC BY 4.0); the CSCI 5612 project notes its NASA and PHL sources and the PHL CC BY-NC-SA 3.0 terms. Do not treat a concept illustration as a captured product interface.
 
-## Add your resume
+## Resume and contact
 
-The repository includes a sanitized portfolio copy of the supplied resume at:
+Resume links point to:
 
 ```text
 assets/resume/Aayush_Bharadwaj_Resume.pdf
 ```
 
-All Resume links target that path. If you publish a newer factual version, replace the file at the same exact path. See [`assets/resume/README.md`](./assets/resume/README.md).
+The PDF is user-supplied and intentionally not modified by the website project.
 
-## Deploy to GitHub Pages
+## GitHub Pages
 
-1. Create or push this folder to the `main` branch of a GitHub repository.
-2. In **Settings → Pages**, set **Source** to **GitHub Actions** if it is not already selected.
-3. Push to `main`, or run the `Deploy static portfolio to GitHub Pages` workflow manually from the **Actions** tab.
-4. The workflow publishes the repository root as a static artifact. No npm install or build command is used.
-5. The site will be available at `https://<username>.github.io/<repository-name>/` (unless a custom domain is configured).
+`.github/workflows/pages.yml` publishes the repository root on pushes to `main` or a manual workflow run. In repository settings, Pages must use **GitHub Actions** as its source. The deployed site URL is `https://aayushx9.github.io/aayushbharadwaj/`.
 
-All internal asset paths are relative (`./css/...`, `./js/...`, `./assets/...`) so the site works in a project repository subpath.
+The custom `404.html` uses the current repository path for its shared assets and return link. If the repository name or hosting base path changes, update those 404 paths as well.
 
-## Troubleshooting
+## Quality checks
 
-- **Blank page or missing styles:** open the browser console and confirm `css/reset.css` and `css/styles.css` load from `./`.
-- **404 on a deployed page:** check the URL includes the repository name for a project site, and confirm the workflow completed under **Actions**.
-- **Project cards missing:** verify `js/projects.js` loads before `js/main.js`; both scripts use relative paths.
-- **Resume link:** the sanitized portfolio copy is already included at the exact path above. Replace it only if you publish a newer factual version.
-- **Screenshot missing:** add the file under `assets/images/projects/` and set its relative `image` value in `js/projects.js`; otherwise the generated visual remains visible.
-- **Motion feels distracting:** the site honors `prefers-reduced-motion` automatically.
+Before a future publication, check:
 
-## PORTFOLIO IMAGE GUIDE
+- Every project is present in `js/projects.js` and visible in the default index.
+- Search and each filter operate on all project entries.
+- Project galleries support previous/next, thumbnail selection, arrow keys, Escape, touch swipes, and full-size original images.
+- Dialogs, keyboard focus, mobile navigation, and reduced-motion behavior work.
+- Every local media path exists and every image has meaningful alt text.
+- External links resolve and clearly represent the correct owner.
+- Desktop and mobile layouts have no horizontal overflow.
+- There are no console errors, unfinished notes, or unsupported project claims.
 
-Recommended screenshot filenames:
-
-- `logiq-dashboard.webp`
-- `will-it-chart.webp`
-- `agent-evaluation.webp`
-- `ghosthunt.webp`
-- `bubblebreak.webp`
-- `micro.webp`
-- `crispai.webp`
-- `scenescript.webp`
-- `csci-5612-exoplanets.webp`
-- `github-analysis.webp`
-- `uxposed.webp`
-- `drawquery.webp`
-- `cmb-firas.webp`
-- `campus-scheduling.webp`
-- `nfl-data-mining.webp`
-
-Use cropped, readable captures at roughly 1600 × 1000 px, export as WebP, and add a concise `imageAlt` describing the interface or result.
+No publishing or deployment is performed by local preview instructions.

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Illustrative ClinsightAI decision-intelligence workflow</title>
+  <desc id="desc">Illustrative workflow using healthcare data, PCA, clustering, and decision support. No clinical data, clusters, or outcomes are shown.</desc>
+  <rect width="1200" height="675" fill="#151619"/>
+  <text x="60" y="64" fill="#FF4A40" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="3">ILLUSTRATIVE WORKFLOW · NO CLINICAL OUTPUTS</text>
+  <text x="60" y="135" fill="#F3F3F1" font-family="Arial,sans-serif" font-size="48" font-weight="700">ClinsightAI</text>
+  <text x="60" y="178" fill="#9A9DA3" font-family="Arial,sans-serif" font-size="21">Healthcare decision intelligence · resume-listed scope</text>
+  <g font-family="Arial,sans-serif">
+    <rect x="70" y="260" width="240" height="180" fill="#202226" stroke="#41434A" stroke-width="2"/>
+    <rect x="365" y="260" width="240" height="180" fill="#202226" stroke="#E2231A" stroke-width="2"/>
+    <rect x="660" y="260" width="240" height="180" fill="#202226" stroke="#41434A" stroke-width="2"/>
+    <rect x="955" y="260" width="175" height="180" fill="#202226" stroke="#41434A" stroke-width="2"/>
+    <text x="96" y="305" fill="#FF4A40" font-size="14" font-weight="700">INPUT</text><text x="96" y="362" fill="#F3F3F1" font-size="25" font-weight="700">Health data</text>
+    <text x="391" y="305" fill="#FF4A40" font-size="14" font-weight="700">REDUCE</text><text x="391" y="362" fill="#F3F3F1" font-size="25" font-weight="700">PCA</text>
+    <text x="686" y="305" fill="#FF4A40" font-size="14" font-weight="700">GROUP</text><text x="686" y="362" fill="#F3F3F1" font-size="25" font-weight="700">Clustering</text>
+    <text x="981" y="305" fill="#FF4A40" font-size="14" font-weight="700">SUPPORT</text><text x="981" y="362" fill="#F3F3F1" font-size="22" font-weight="700">Decision</text>
+  </g>
+  <g fill="none" stroke="#FF4A40" stroke-width="3" aria-hidden="true"><path d="M314 350h44m-10-10 10 10-10 10"/><path d="M609 350h44m-10-10 10 10-10 10"/><path d="M904 350h44m-10-10 10 10-10 10"/></g>
+  <text x="60" y="548" fill="#9A9DA3" font-family="Arial,sans-serif" font-size="18">PCA-based clustering is described in the resume; no dataset or model result is available here.</text>
+</svg>

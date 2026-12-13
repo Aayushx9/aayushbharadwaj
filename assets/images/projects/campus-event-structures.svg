@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Campus event scheduling data structures</title>
+  <desc id="desc">Illustrative view of Aayush's documented Part A contribution: event model, ArrayList storage, linked-list storage, and random event generation.</desc>
+  <rect width="1200" height="675" fill="#151619"/>
+  <text x="60" y="64" fill="#FF4A40" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="3">TEAM PROJECT · AAYUSH PART A</text>
+  <text x="60" y="135" fill="#F3F3F1" font-family="Arial,sans-serif" font-size="48" font-weight="700">Event storage and generation</text>
+  <g font-family="Arial,sans-serif">
+    <rect x="62" y="250" width="250" height="198" fill="#202226" stroke="#41434A" stroke-width="2"/>
+    <rect x="350" y="250" width="250" height="198" fill="#202226" stroke="#E2231A" stroke-width="2"/>
+    <rect x="638" y="250" width="250" height="198" fill="#202226" stroke="#41434A" stroke-width="2"/>
+    <rect x="926" y="250" width="212" height="198" fill="#202226" stroke="#41434A" stroke-width="2"/>
+    <text x="88" y="297" fill="#FF4A40" font-size="14" font-weight="700">MODEL</text><text x="88" y="355" fill="#F3F3F1" font-size="25" font-weight="700">Event record</text><text x="88" y="400" fill="#9A9DA3" font-size="17">ID · time · location</text>
+    <text x="376" y="297" fill="#FF4A40" font-size="14" font-weight="700">STORE A</text><text x="376" y="355" fill="#F3F3F1" font-size="25" font-weight="700">ArrayList</text><text x="376" y="400" fill="#9A9DA3" font-size="17">Insert · delete · search</text>
+    <text x="664" y="297" fill="#FF4A40" font-size="14" font-weight="700">STORE B</text><text x="664" y="355" fill="#F3F3F1" font-size="25" font-weight="700">Linked list</text><text x="664" y="400" fill="#9A9DA3" font-size="17">Insert · delete · search</text>
+    <text x="952" y="297" fill="#FF4A40" font-size="14" font-weight="700">UTILITY</text><text x="952" y="355" fill="#F3F3F1" font-size="23" font-weight="700">Random</text><text x="952" y="387" fill="#F3F3F1" font-size="23" font-weight="700">generator</text>
+  </g>
+  <text x="60" y="548" fill="#9A9DA3" font-family="Arial,sans-serif" font-size="18">Contribution follows the team repository README; other team members owned other parts.</text>
+</svg>

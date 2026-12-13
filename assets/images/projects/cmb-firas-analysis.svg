@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Illustrative CMB and FIRAS thesis workflow</title>
+  <desc id="desc">Illustrative thesis workflow from COBE/FIRAS spectra through blackbody-radiation inversion to CMB dipole analysis. No spectrum or numerical result is fabricated.</desc>
+  <rect width="1200" height="675" fill="#151619"/>
+  <text x="60" y="64" fill="#FF4A40" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="3">ILLUSTRATIVE THESIS WORKFLOW</text>
+  <text x="60" y="135" fill="#F3F3F1" font-family="Arial,sans-serif" font-size="48" font-weight="700">CMB dipole and FIRAS analysis</text>
+  <g font-family="Arial,sans-serif">
+    <rect x="70" y="250" width="260" height="190" fill="#202226" stroke="#41434A" stroke-width="2"/>
+    <rect x="382" y="250" width="260" height="190" fill="#202226" stroke="#E2231A" stroke-width="2"/>
+    <rect x="694" y="250" width="260" height="190" fill="#202226" stroke="#41434A" stroke-width="2"/>
+    <rect x="1006" y="250" width="130" height="190" fill="#202226" stroke="#41434A" stroke-width="2"/>
+    <text x="98" y="296" fill="#FF4A40" font-size="14" font-weight="700">DATA</text><text x="98" y="355" fill="#F3F3F1" font-size="25" font-weight="700">COBE / FIRAS</text><text x="98" y="397" fill="#9A9DA3" font-size="17">Radiation spectrum</text>
+    <text x="410" y="296" fill="#FF4A40" font-size="14" font-weight="700">METHOD</text><text x="410" y="355" fill="#F3F3F1" font-size="25" font-weight="700">Blackbody</text><text x="410" y="389" fill="#F3F3F1" font-size="25" font-weight="700">inversion</text>
+    <text x="722" y="296" fill="#FF4A40" font-size="14" font-weight="700">ANALYSIS</text><text x="722" y="355" fill="#F3F3F1" font-size="25" font-weight="700">CMB dipole</text><text x="722" y="397" fill="#9A9DA3" font-size="17">Numerical + statistical</text>
+    <text x="1032" y="296" fill="#FF4A40" font-size="14" font-weight="700">WORK</text><text x="1032" y="355" fill="#F3F3F1" font-size="22" font-weight="700">MSc</text><text x="1032" y="389" fill="#F3F3F1" font-size="22" font-weight="700">thesis</text>
+  </g>
+  <g fill="none" stroke="#FF4A40" stroke-width="3" aria-hidden="true"><path d="M334 345h42m-10-10 10 10-10 10"/><path d="M646 345h42m-10-10 10 10-10 10"/><path d="M958 345h42m-10-10 10 10-10 10"/></g>
+  <text x="60" y="548" fill="#9A9DA3" font-family="Arial,sans-serif" font-size="18">Workflow based on the supplied resume; thesis figures were not available to inspect.</text>
+</svg>

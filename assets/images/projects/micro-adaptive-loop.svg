@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Illustrative Bayesian adaptive-study loop</title>
+  <desc id="desc">Illustrative sequence from learner evidence to mastery estimate, uncertainty, and a next study step. It contains no model outputs.</desc>
+  <rect width="1200" height="675" fill="#151619"/>
+  <text x="60" y="64" fill="#FF4A40" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="3">ILLUSTRATIVE WORKFLOW · NO RESULT DATA</text>
+  <text x="60" y="135" fill="#F3F3F1" font-family="Arial,sans-serif" font-size="48" font-weight="700">Evidence informs the next study step</text>
+  <g font-family="Arial,sans-serif">
+    <rect x="60" y="250" width="245" height="195" fill="#202226" stroke="#41434A" stroke-width="2"/>
+    <rect x="355" y="250" width="245" height="195" fill="#202226" stroke="#E2231A" stroke-width="2"/>
+    <rect x="650" y="250" width="245" height="195" fill="#202226" stroke="#41434A" stroke-width="2"/>
+    <rect x="945" y="250" width="195" height="195" fill="#202226" stroke="#41434A" stroke-width="2"/>
+    <text x="86" y="293" fill="#FF4A40" font-size="14" font-weight="700">OBSERVE</text><text x="86" y="350" fill="#F3F3F1" font-size="25" font-weight="700">Learner evidence</text><text x="86" y="394" fill="#9A9DA3" font-size="17">Answer confidence + speed</text>
+    <text x="381" y="293" fill="#FF4A40" font-size="14" font-weight="700">UPDATE</text><text x="381" y="350" fill="#F3F3F1" font-size="25" font-weight="700">Mastery posterior</text><text x="381" y="394" fill="#9A9DA3" font-size="17">Beta-Bernoulli model</text>
+    <text x="676" y="293" fill="#FF4A40" font-size="14" font-weight="700">ESTIMATE</text><text x="676" y="350" fill="#F3F3F1" font-size="25" font-weight="700">Uncertainty</text><text x="676" y="394" fill="#9A9DA3" font-size="17">Credible intervals</text>
+    <text x="971" y="293" fill="#FF4A40" font-size="14" font-weight="700">ADAPT</text><text x="971" y="350" fill="#F3F3F1" font-size="25" font-weight="700">Next step</text><text x="971" y="394" fill="#9A9DA3" font-size="17">Canvas context</text>
+  </g>
+  <g fill="none" stroke="#FF4A40" stroke-width="3" aria-hidden="true"><path d="M308 348h42m-10-10 10 10-10 10"/><path d="M603 348h42m-10-10 10 10-10 10"/><path d="M898 348h42m-10-10 10 10-10 10"/></g>
+  <text x="60" y="548" fill="#9A9DA3" font-family="Arial,sans-serif" font-size="18">Illustration based on the resume and prior project summary; source repository unavailable.</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Data analysis agent and evaluation pipeline</title>
+  <desc id="desc">Architecture overview drawn from the repository README, not a screenshot of a running application.</desc>
+  <rect width="1200" height="675" fill="#151619"/>
+  <text x="58" y="62" fill="#FF4A40" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="3">ARCHITECTURE OVERVIEW · NOT A SCREENSHOT</text>
+  <text x="58" y="132" fill="#F3F3F1" font-family="Arial,sans-serif" font-size="48" font-weight="700">A question becomes an auditable answer</text>
+  <g font-family="Arial,sans-serif">
+    <rect x="58" y="244" width="185" height="175" fill="#202226" stroke="#41434A" stroke-width="2"/>
+    <text x="80" y="282" fill="#FF4A40" font-size="15" font-weight="700">01 · INPUT</text>
+    <text x="80" y="337" fill="#F3F3F1" font-size="25" font-weight="700">CSV</text>
+    <text x="80" y="375" fill="#D6D8DB" font-size="18">Question</text>
+
+    <rect x="278" y="244" width="195" height="175" fill="#202226" stroke="#41434A" stroke-width="2"/>
+    <text x="300" y="282" fill="#FF4A40" font-size="15" font-weight="700">02 · ANALYZE</text>
+    <text x="300" y="337" fill="#F3F3F1" font-size="24" font-weight="700">Inspect</text>
+    <text x="300" y="375" fill="#D6D8DB" font-size="18">Plan + code</text>
+
+    <rect x="508" y="244" width="195" height="175" fill="#202226" stroke="#41434A" stroke-width="2"/>
+    <text x="530" y="282" fill="#FF4A40" font-size="15" font-weight="700">03 · EXECUTE</text>
+    <text x="530" y="337" fill="#F3F3F1" font-size="24" font-weight="700">Validate</text>
+    <text x="530" y="375" fill="#D6D8DB" font-size="18">Restricted run</text>
+
+    <rect x="738" y="244" width="185" height="175" fill="#202226" stroke="#41434A" stroke-width="2"/>
+    <text x="760" y="282" fill="#FF4A40" font-size="15" font-weight="700">04 · TRACE</text>
+    <text x="760" y="337" fill="#F3F3F1" font-size="24" font-weight="700">Answer</text>
+    <text x="760" y="375" fill="#D6D8DB" font-size="18">Evidence + JSON</text>
+
+    <rect x="958" y="244" width="184" height="175" fill="#202226" stroke="#E2231A" stroke-width="2"/>
+    <text x="980" y="282" fill="#FF4A40" font-size="15" font-weight="700">05 · EVALUATE</text>
+    <text x="980" y="337" fill="#F3F3F1" font-size="24" font-weight="700">Five checks</text>
+    <text x="980" y="375" fill="#D6D8DB" font-size="18">Trace quality</text>
+  </g>
+  <g fill="none" stroke="#FF4A40" stroke-width="3" aria-hidden="true">
+    <path d="M244 331h26m-9-9 9 9-9 9"/><path d="M474 331h26m-9-9 9 9-9 9"/>
+    <path d="M704 331h26m-9-9 9 9-9 9"/><path d="M924 331h26m-9-9 9 9-9 9"/>
+  </g>
+  <text x="58" y="520" fill="#9A9DA3" font-family="Arial,sans-serif" font-size="19">Numerical correctness · data grounding · method · completeness · hallucination checks</text>
+  <text x="58" y="603" fill="#6D7077" font-family="Arial,sans-serif" font-size="15">Offline deterministic checks; an optional LLM judge supplements selected dimensions.</text>
+</svg>

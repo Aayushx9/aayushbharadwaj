@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Illustrative dark-pattern analysis workflow</title>
+  <desc id="desc">Illustrative workflow for collecting interface copy, classifying patterns, and reviewing severity. No project data or measured counts are shown.</desc>
+  <rect width="1200" height="675" fill="#151619"/>
+  <text x="60" y="64" fill="#FF4A40" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="3">ILLUSTRATIVE WORKFLOW · NO RESULT DATA</text>
+  <text x="60" y="135" fill="#F3F3F1" font-family="Arial,sans-serif" font-size="48" font-weight="700">From interface language to review</text>
+  <g font-family="Arial,sans-serif">
+    <rect x="65" y="245" width="300" height="210" fill="#202226" stroke="#41434A" stroke-width="2"/>
+    <rect x="450" y="245" width="300" height="210" fill="#202226" stroke="#E2231A" stroke-width="2"/>
+    <rect x="835" y="245" width="300" height="210" fill="#202226" stroke="#41434A" stroke-width="2"/>
+    <text x="95" y="290" fill="#FF4A40" font-size="14" font-weight="700">01 · COLLECT</text><text x="95" y="350" fill="#F3F3F1" font-size="28" font-weight="700">UI copy</text><text x="95" y="395" fill="#9A9DA3" font-size="18">Checkout interface text</text>
+    <text x="480" y="290" fill="#FF4A40" font-size="14" font-weight="700">02 · CLASSIFY</text><text x="480" y="350" fill="#F3F3F1" font-size="28" font-weight="700">Pattern categories</text><text x="480" y="395" fill="#9A9DA3" font-size="18">Rule-based cues</text>
+    <text x="865" y="290" fill="#FF4A40" font-size="14" font-weight="700">03 · ASSESS</text><text x="865" y="350" fill="#F3F3F1" font-size="28" font-weight="700">Severity index</text><text x="865" y="395" fill="#9A9DA3" font-size="18">Compliance-oriented analysis</text>
+  </g>
+  <g fill="none" stroke="#FF4A40" stroke-width="3" aria-hidden="true"><path d="M368 350h72m-10-10 10 10-10 10"/><path d="M753 350h72m-10-10 10 10-10 10"/></g>
+  <text x="65" y="548" fill="#9A9DA3" font-family="Arial,sans-serif" font-size="18">Illustrative workflow only · saved rule findings appear in the gallery.</text>
+</svg>

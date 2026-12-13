@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Illustrative NASA exoplanet analysis workflow</title>
+  <desc id="desc">Illustrative sequence for exploring NASA exoplanet data with bootstrap hypothesis testing. No data values or test results are shown.</desc>
+  <rect width="1200" height="675" fill="#151619"/>
+  <text x="60" y="64" fill="#FF4A40" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="3">ILLUSTRATIVE WORKFLOW · NO RESULT DATA</text>
+  <text x="60" y="135" fill="#F3F3F1" font-family="Arial,sans-serif" font-size="48" font-weight="700">Explore, resample, test</text>
+  <g font-family="Arial,sans-serif">
+    <rect x="90" y="250" width="280" height="195" fill="#202226" stroke="#41434A" stroke-width="2"/>
+    <rect x="460" y="250" width="280" height="195" fill="#202226" stroke="#E2231A" stroke-width="2"/>
+    <rect x="830" y="250" width="280" height="195" fill="#202226" stroke="#41434A" stroke-width="2"/>
+    <text x="120" y="295" fill="#FF4A40" font-size="14" font-weight="700">SOURCE</text><text x="120" y="355" fill="#F3F3F1" font-size="27" font-weight="700">NASA archive</text><text x="120" y="399" fill="#9A9DA3" font-size="17">Exoplanet catalog</text>
+    <text x="490" y="295" fill="#FF4A40" font-size="14" font-weight="700">EXPLORE</text><text x="490" y="355" fill="#F3F3F1" font-size="27" font-weight="700">EDA</text><text x="490" y="399" fill="#9A9DA3" font-size="17">Distributions + patterns</text>
+    <text x="860" y="295" fill="#FF4A40" font-size="14" font-weight="700">TEST</text><text x="860" y="355" fill="#F3F3F1" font-size="27" font-weight="700">Bootstrap</text><text x="860" y="399" fill="#9A9DA3" font-size="17">Hypothesis testing</text>
+  </g>
+  <g fill="none" stroke="#FF4A40" stroke-width="3" aria-hidden="true"><path d="M374 348h80m-10-10 10 10-10 10"/><path d="M744 348h80m-10-10 10 10-10 10"/></g>
+  <text x="60" y="548" fill="#9A9DA3" font-family="Arial,sans-serif" font-size="18">Resume-listed scope; source notebook and numerical findings were not available.</text>
+</svg>
