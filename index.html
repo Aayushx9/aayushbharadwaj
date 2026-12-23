@@ -32,8 +32,10 @@
   <script src="./js/projects.js" defer></script>
   <script src="./js/projects-ui.js" defer></script>
   <script src="./js/main.js" defer></script>
+  <script src="./js/network.js" defer></script>
 </head>
 <body>
+  <canvas id="data-network" aria-hidden="true"></canvas>
   <a class="skip-link" href="#main-content">Skip to content</a>
 
   <header class="site-header" id="site-header">
@@ -46,12 +48,7 @@
         <span></span><span></span><span></span>
       </button>
       <nav class="primary-nav" id="primary-navigation" aria-label="Primary navigation">
-        <a href="#projects">Work</a>
-        <a href="#research">Research</a>
-        <a href="#about">Background</a>
-        <a href="#toolkit">Toolkit</a>
-        <a href="#contact">Contact</a>
-        <a class="nav-resume" href="./assets/resume/Aayush_Bharadwaj_Resume.pdf">Resume <span aria-hidden="true">↗</span></a>
+        <a href="#about">About</a><a href="#experience">Experience</a><a href="#research">Research</a><a href="#education">Education</a><a href="#featured">Projects</a><a href="#toolkit">Skills</a><a href="#contact">Contact</a><a class="nav-resume" href="./assets/resume/Aayush_Bharadwaj_Resume.pdf">Resume <span class="ico ico-out" aria-hidden="true"></span></a>
       </nav>
     </div>
     <div class="reading-progress" id="reading-progress" aria-hidden="true"><span></span></div>
@@ -61,15 +58,15 @@
     <section class="hero section-pad" id="top" aria-labelledby="hero-title">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span>AI / MACHINE LEARNING / DATA SCIENCE</p>
-          <h1 id="hero-title">I build with data.<br><em>I measure what works.</em></h1>
-          <p class="hero-lede">I work across AI engineering, machine learning, data science and software systems, from LLM and multimodal applications to evaluating the evidence behind their results.</p>
+          <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span>AI / ML ENGINEERING · AGENT SYSTEMS</p>
+          <h1 id="hero-title"><span class="hero-line">I build with data.</span> <em class="hero-line">I measure what works.</em></h1>
+          <p class="hero-lede">I engineer AI/ML and software systems: LLM agents and their evaluation and benchmarking, data pipelines and analytics, and backend and cloud services.</p>
           <p class="hero-meta">MS Data Science <span aria-hidden="true">·</span> University of Colorado Boulder <span aria-hidden="true">·</span> Boulder, Colorado</p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#projects">Explore all work <span aria-hidden="true">↓</span></a>
-            <a class="button button-secondary" href="https://github.com/Aayushx9" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
-            <a class="button button-secondary" href="https://linkedin.com/in/aayushbharadwaj" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
-            <a class="button button-secondary" href="./assets/resume/Aayush_Bharadwaj_Resume.pdf">Resume <span aria-hidden="true">↗</span></a>
+            <a class="button button-primary" href="#featured">Explore my work <span class="ico ico-down" aria-hidden="true"></span></a>
+            <a class="button button-secondary" href="https://github.com/Aayushx9" target="_blank" rel="noopener noreferrer">GitHub <span class="ico ico-out" aria-hidden="true"></span></a>
+            <a class="button button-secondary" href="https://linkedin.com/in/aayushbharadwaj" target="_blank" rel="noopener noreferrer">LinkedIn <span class="ico ico-out" aria-hidden="true"></span></a>
+            <a class="button button-secondary" href="./assets/resume/Aayush_Bharadwaj_Resume.pdf">Resume <span class="ico ico-out" aria-hidden="true"></span></a>
           </div>
           <a class="hero-email" href="mailto:aayushchinmay@gmail.com">aayushchinmay@gmail.com</a>
         </div>
@@ -81,11 +78,39 @@
       <div class="hero-bottom container" aria-hidden="true"><span>SCROLL TO EXPLORE</span><span><span id="hero-project-count">19</span> PROJECT ENTRIES</span></div>
     </section>
 
-    <section class="work section-pad" id="projects" aria-labelledby="projects-title">
+    <section class="about section-pad" id="about" aria-labelledby="about-title"><div class="container"><div class="section-heading"><div><p class="section-kicker">01 / ABOUT</p><h2 id="about-title">Engineering AI systems<br><em>that hold up.</em></h2></div></div><div class="story"><p>I build AI and machine learning systems and the software around them: LLM and agent applications, data pipelines and analytics, and backend and cloud services. At Honda 99P Labs my focus was agent evaluation and benchmarking.</p><p>I am completing an MS in Data Science at the University of Colorado Boulder. My physics degree from Birla Institute of Technology, Mesra gave me the habit of testing a model against evidence, and I bring it to every system I ship.</p></div></div></section>
+
+<section class="experience section-pad" id="experience" aria-labelledby="experience-title"><div class="container"><div class="section-heading"><div><p class="section-kicker">02 / EXPERIENCE</p><h2 id="experience-title">Where I have<br><em>done the work.</em></h2></div><p class="section-intro">Professional and leadership roles. Personal and academic projects are listed separately below.</p></div><ol class="timeline"><li class="timeline-item"><div class="timeline-when"><strong>Sep 2026 to Dec 2026</strong><span>Research co-op</span><span>Remote, Boulder, CO</span></div><div><h3>AI Engineer, Benchmarking Agent Evaluation Layer (Research) Co-Op</h3><p class="timeline-org">Honda 99P Labs</p><ul><li>Designed and benchmarked the evaluation layer for an AI agent on a real task, scoring quantitative metrics, qualitative judgment and implicit signals (retries, rewrites, abandonment) to define good performance before production deployment.</li><li>Constructed a multi-labeler ground-truth pipeline with inter-rater agreement analysis, and validated the automated scoring harness against human judgment for reliability and reproducibility.</li><li>Benchmarked the data-analysis evaluator on an 8-case controlled suite, with 39 passing tests across agent, evaluator and benchmark modules.</li></ul><div class="timeline-stats"><p><strong>97.5%</strong>dimension-level accuracy (39/40)</p><p><strong>50%</strong>case-level agreement (4/8)</p><p><strong>39</strong>passing tests</p></div></div></li><li class="timeline-item"><div class="timeline-when"><span>Student leadership</span></div><div><h3>Co-Head</h3><p class="timeline-org">Astronomy &amp; Astrophysics Club</p></div></li></ol></div></section>
+
+<section class="research section-pad" id="research" aria-labelledby="research-title"><div class="container"><div class="section-heading agent-heading"><div><p class="section-kicker">03 / AI SYSTEMS &amp; EVALUATION</p><h2 id="research-title">Building agents isn’t enough.<br><em>We need to know when they work.</em></h2></div></div>
+<div class="education-grid"><article class="education-card"><h3>Quantitative and qualitative evaluation</h3><p class="education-coursework">Scoring agent performance across quantitative metrics and qualitative judgment on a real task.</p></article><article class="education-card"><h3>Behavioral signals</h3><p class="education-coursework">Retries, rewrites and abandonment as implicit evidence of whether the agent is helping.</p></article><article class="education-card"><h3>Automated scoring vs. human judgment</h3><p class="education-coursework">Validating the automated scoring harness against people, for reliability and reproducibility.</p></article><article class="education-card"><h3>Ground truth and agreement</h3><p class="education-coursework">A multi-labeler ground-truth pipeline with inter-rater agreement analysis.</p></article></div>
+<article class="role-card agent-card"><div class="role-card-top"><span>HONDA 99P LABS · RESEARCH CO-OP</span><span>SEP 2026 TO DEC 2026</span></div><h3>Benchmarking Agent Evaluation Layer<br><em>My engineering contributions</em></h3><ul class="role-focus"><li>Designed and benchmarked the evaluation layer for an AI agent on a real task, defining what good performance means before production deployment.</li><li>Constructed the multi-labeler ground-truth pipeline with inter-rater agreement analysis.</li><li>Validated automated scoring harness output against human judgment.</li></ul>
+<div class="timeline-stats"><p><strong>97.5%</strong>dimension-level accuracy (39/40)</p><p><strong>50%</strong>case-level agreement (4/8)</p><p><strong>8</strong>controlled benchmark cases</p><p><strong>39</strong>passing tests</p></div></article></div></section>
+
+<section class="education-section section-pad" id="education" aria-labelledby="education-title"><div class="container"><div class="section-heading"><div><p class="section-kicker">04 / EDUCATION</p><h2 id="education-title">Quantitative<br><em>at the core.</em></h2></div></div><div class="education-grid">
+          <article class="education-card">
+            <p class="education-label">CURRENT</p>
+            <h3>MS Data Science</h3>
+            <p>University of Colorado Boulder</p>
+            <div class="education-meta"><span>Boulder, Colorado</span><span>Aug 2025 — May 2027</span></div>
+            <p class="education-coursework">Coursework includes NLP, neural networks and deep learning, statistical learning, machine learning, data mining, data structures and algorithms, and statistical methods.</p>
+          </article>
+          <article class="education-card">
+            <p class="education-label">PREVIOUS</p>
+            <h3>Integrated MSc Physics</h3>
+            <p>Birla Institute of Technology, Mesra</p>
+            <div class="education-meta"><span>Ranchi, India</span><span>2020 — 2025</span></div>
+            <p class="education-coursework">Coursework includes computational physics, CFD, numerical methods, probability and statistics, quantum mechanics, statistical mechanics, electrodynamics, and C/C++.</p>
+          </article>
+        </div></div></section>
+
+<section class="featured section-pad" id="featured" aria-labelledby="featured-title"><div class="container"><div class="section-heading"><div><p class="section-kicker">05 / FEATURED PROJECTS</p><h2 id="featured-title">Ten worth<br><em>a closer look.</em></h2></div><p class="section-intro">Open any project for the full write-up, gallery and source links.</p></div><div class="feature-list" id="featured-list"></div></div></section>
+
+<section class="work section-pad" id="projects" aria-labelledby="projects-title">
       <div class="container">
         <div class="section-heading">
           <div>
-            <p class="section-kicker">01 / PROJECT INDEX</p>
+            <p class="section-kicker">06 / ALL PROJECTS</p>
             <h2 id="projects-title">The work,<br><em>in full.</em></h2>
           </div>
           <p class="section-intro">Research, engineering, data analysis and coursework all live together so every project is easy to find and evaluate.</p>
@@ -118,58 +143,7 @@
       </div>
     </section>
 
-    <section class="research section-pad" id="research" aria-labelledby="research-title">
-      <div class="container">
-        <div class="research-layout">
-          <div class="research-intro">
-            <p class="section-kicker">02 / CURRENT RESEARCH</p>
-            <h2 id="research-title">Evaluation is<br><em>part of the system.</em></h2>
-            <p>My current research direction asks how to define useful agent performance, gather behavioral evidence, and test whether automated evaluation agrees with human judgment.</p>
-            <p class="research-note">The repository linked in the project index is an independent evaluation-layer prototype. The capstone affiliation below is stated separately from that repository.</p>
-          </div>
-          <article class="role-card">
-            <div class="role-card-top"><span>CAPSTONE RESEARCH</span><span>AUG 2026 TO PRESENT</span></div>
-            <h3>AI/ML Researcher<br><em>Agent Evaluation &amp; Data Science</em></h3>
-            <p>Honda 99P Labs Capstone · University of Colorado Boulder</p>
-            <ul class="role-focus">
-              <li>Quantitative and qualitative agent scoring</li>
-              <li>Behavioral signals, ground truth, and inter-rater agreement</li>
-              <li>Validation of automated scoring against human judgment</li>
-            </ul>
-            <p class="role-source">Role and affiliation wording follow the supplied resume.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="about section-pad" id="about" aria-labelledby="about-title">
-      <div class="container">
-        <div class="section-heading">
-          <div>
-            <p class="section-kicker">03 / BACKGROUND</p>
-            <h2 id="about-title">Quantitative at the core.<br><em>Practical by design.</em></h2>
-          </div>
-          <p class="section-intro">Physics gave me a foundation in mathematical modeling and computation. Data science lets me bring that rigor to machine learning, analytical questions, and working software.</p>
-        </div>
-
-        <div class="education-grid">
-          <article class="education-card">
-            <p class="education-label">CURRENT</p>
-            <h3>MS Data Science</h3>
-            <p>University of Colorado Boulder</p>
-            <div class="education-meta"><span>Boulder, Colorado</span><span>Aug 2025 — May 2027</span></div>
-            <p class="education-coursework">Coursework includes NLP, neural networks and deep learning, statistical learning, machine learning, data mining, data structures and algorithms, and statistical methods.</p>
-          </article>
-          <article class="education-card">
-            <p class="education-label">PREVIOUS</p>
-            <h3>Integrated MSc Physics</h3>
-            <p>Birla Institute of Technology, Mesra</p>
-            <div class="education-meta"><span>Ranchi, India</span><span>2020 — 2025</span></div>
-            <p class="education-coursework">Coursework includes computational physics, CFD, numerical methods, probability and statistics, quantum mechanics, statistical mechanics, electrodynamics, and C/C++.</p>
-          </article>
-        </div>
-
-        <div class="recognition-block">
+<section class="toolkit section-pad" id="toolkit" aria-labelledby="toolkit-title"><div class="container"><div class="section-heading"><div><p class="section-kicker">07 / SKILLS &amp; CREDENTIALS</p><h2 id="toolkit-title">Tools for the<br><em>whole loop.</em></h2></div></div><div class="skill-list"><div class="skill-row"><h3>Programming Languages</h3><ul><li>Python</li><li>R</li><li>SQL</li><li>C</li><li>C++</li><li>MATLAB</li></ul></div><div class="skill-row"><h3>AI &amp; Machine Learning</h3><ul><li>Artificial Intelligence</li><li>PyTorch</li><li>Scikit-learn</li><li>XGBoost</li><li>Transformers</li><li>LSTM autoencoders</li><li>SHAP</li><li>Recommender systems</li><li>Multimodal AI</li><li>Pandas</li><li>NumPy</li></ul></div><div class="skill-row"><h3>LLMs &amp; Agent Engineering</h3><ul><li>LLM systems</li><li>RAG</li><li>Agent systems</li><li>Agent Workflows</li><li>AI Agent Orchestration</li><li>LangGraph</li><li>MCP Servers</li><li>Agent evaluation</li><li>Knowledge Graphs</li><li>pgvector</li></ul></div><div class="skill-row"><h3>Cloud &amp; Infrastructure</h3><ul><li>AWS</li><li>Azure</li><li>Amazon Bedrock</li><li>Cloud Architecture</li><li>Containers</li><li>Docker</li><li>Kubernetes</li><li>Infrastructure as Code</li><li>Distributed systems</li></ul></div><div class="skill-row"><h3>Backend &amp; API Development</h3><ul><li>API Development</li><li>REST APIs</li><li>FastAPI</li><li>Streamlit</li><li>Gradio</li><li>Event-Driven Architecture</li><li>Domain Modeling</li><li>Legacy System Integration</li></ul></div><div class="skill-row"><h3>Data Engineering</h3><ul><li>Data Pipelines</li><li>Data Integration</li><li>Data Quality</li></ul></div><div class="skill-row"><h3>DevOps, Testing &amp; Observability</h3><ul><li>Git</li><li>CI/CD</li><li>Automated Testing</li><li>Regression Testing</li><li>Observability</li><li>Production Delivery</li></ul></div><div class="skill-row"><h3>Statistics &amp; Analytics</h3><ul><li>Bayesian inference</li><li>GLMs (Poisson, NB)</li><li>Multiple linear regression</li><li>ANOVA</li><li>Hypothesis testing</li><li>Bootstrapping</li><li>PCA</li><li>Cross-validation</li></ul></div><div class="skill-row"><h3>Scientific Computing</h3><ul><li>Numerical methods</li><li>PDEs</li><li>Simulation</li><li>Computational physics</li><li>CFD</li><li>Quantum mechanics</li><li>Statistical mechanics</li><li>Data structures &amp; algorithms</li></ul></div><div class="skill-row"><h3>Responsible AI &amp; Security</h3><ul><li>Responsible AI</li><li>Security Compliance</li></ul></div></div><div class="recognition-block">
           <p class="section-kicker">CREDENTIALS / RECOGNITION</p>
           <ul class="recognition-list">
             <li><span>Certification</span><strong>Azure MLOps &amp; GenAI</strong></li>
@@ -177,44 +151,22 @@
             <li><span>Recognition</span><strong>1st · CFD Analysis, SAE ISS ADC</strong></li>
             <li><span>Leadership</span><strong>Co-Head · Astronomy &amp; Astrophysics Club</strong></li>
           </ul>
-          <p class="role-source">Credential and recognition names follow the supplied resume; issuer/date details were not provided here.</p>
-        </div>
-      </div>
-    </section>
+</div></div></section>
 
-    <section class="toolkit section-pad" id="toolkit" aria-labelledby="toolkit-title">
-      <div class="container">
-        <div class="section-heading">
-          <div>
-            <p class="section-kicker">04 / TOOLKIT</p>
-            <h2 id="toolkit-title">Tools for the<br><em>whole loop.</em></h2>
-          </div>
-          <p class="section-intro">A practical toolkit across modeling, analysis, application engineering, and quantitative foundations.</p>
-        </div>
-
-        <div class="toolkit-grid">
-          <article class="toolkit-group"><span class="toolkit-index">01</span><h3>AI &amp; machine learning</h3><ul><li>PyTorch</li><li>Scikit-learn</li><li>XGBoost</li><li>Transformers</li><li>LSTM autoencoders</li><li>SHAP</li><li>Recommender systems</li><li>LLM systems &amp; RAG</li><li>LangGraph</li><li>Agent evaluation</li><li>Multimodal AI</li></ul></article>
-          <article class="toolkit-group"><span class="toolkit-index">02</span><h3>Data &amp; statistics</h3><ul><li>Python</li><li>R</li><li>SQL</li><li>Pandas</li><li>NumPy</li><li>Bayesian inference</li><li>Regression &amp; GLMs</li><li>ANOVA</li><li>Hypothesis testing</li><li>Bootstrapping</li><li>PCA</li></ul></article>
-          <article class="toolkit-group"><span class="toolkit-index">03</span><h3>Engineering &amp; cloud</h3><ul><li>FastAPI</li><li>Streamlit</li><li>Gradio</li><li>Docker</li><li>Kubernetes</li><li>REST APIs</li><li>Git</li><li>Azure</li><li>AWS</li><li>pgvector</li><li>Distributed systems</li></ul></article>
-          <article class="toolkit-group"><span class="toolkit-index">04</span><h3>Quantitative foundations</h3><ul><li>C / C++</li><li>MATLAB</li><li>Numerical methods</li><li>Computational physics</li><li>CFD</li><li>Partial differential equations</li><li>Simulation</li><li>Quantum mechanics</li><li>Statistical mechanics</li></ul></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="contact section-pad" id="contact" aria-labelledby="contact-title">
+<section class="contact section-pad" id="contact" aria-labelledby="contact-title">
       <div class="container">
         <div class="contact-layout">
           <div>
-            <p class="section-kicker">05 / CONTACT</p>
+            <p class="section-kicker">08 / CONTACT</p>
             <h2 id="contact-title">Let’s make<br><em>the evidence useful.</em></h2>
           </div>
           <div class="contact-copy">
             <p>I’m interested in AI/ML engineering, data science, analytical systems, and practical evaluation work.</p>
-            <a class="contact-email" href="mailto:aayushchinmay@gmail.com">aayushchinmay@gmail.com <span aria-hidden="true">↗</span></a>
+            <a class="contact-email" href="mailto:aayushchinmay@gmail.com">aayushchinmay@gmail.com <span class="ico ico-out" aria-hidden="true"></span></a>
             <div class="contact-links">
-              <a href="https://github.com/Aayushx9" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
-              <a href="https://linkedin.com/in/aayushbharadwaj" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
-              <a href="./assets/resume/Aayush_Bharadwaj_Resume.pdf">Resume <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/Aayushx9" target="_blank" rel="noopener noreferrer">GitHub <span class="ico ico-out" aria-hidden="true"></span></a>
+              <a href="https://linkedin.com/in/aayushbharadwaj" target="_blank" rel="noopener noreferrer">LinkedIn <span class="ico ico-out" aria-hidden="true"></span></a>
+              <a href="./assets/resume/Aayush_Bharadwaj_Resume.pdf">Resume <span class="ico ico-out" aria-hidden="true"></span></a>
             </div>
           </div>
         </div>
@@ -226,7 +178,7 @@
     <div class="container footer-inner">
       <p>© <span id="current-year">2026</span> Aayush Bharadwaj</p>
       <p>AI · DATA · ENGINEERING</p>
-      <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+      <a href="#top">Back to top <span class="ico ico-up" aria-hidden="true"></span></a>
     </div>
   </footer>
 
@@ -257,7 +209,7 @@
       </div>
       <div class="image-viewer-bottom">
         <div class="image-viewer-thumbnails" id="image-viewer-thumbnails" role="group" aria-label="Select an image from this project"></div>
-        <a class="image-viewer-original" id="image-viewer-original" href="#" target="_blank" rel="noopener noreferrer">Open original image <span aria-hidden="true">↗</span></a>
+        <a class="image-viewer-original" id="image-viewer-original" href="#" target="_blank" rel="noopener noreferrer">Open original image <span class="ico ico-out" aria-hidden="true"></span></a>
       </div>
     </div>
   </dialog>
