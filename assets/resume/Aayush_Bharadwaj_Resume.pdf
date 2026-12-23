@@ -1,86 +1,2010 @@
-%PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document (opensource)
+%PDF-1.3
+%âãÏÓ
 1 0 obj
 <<
-/F1 2 0 R /F2 3 0 R /F3 4 0 R /F4 5 0 R
+/PageMode /UseNone
+/Pages 2 0 R
+/Type /Catalog
 >>
 endobj
 2 0 obj
 <<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+/Count 1
+/Kids [ 3 0 R ]
+/Type /Pages
 >>
 endobj
 3 0 obj
 <<
-/BaseFont /Times-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+/Contents 4 0 R
+/MediaBox [ 0.0 0.0 612 792 ]
+/Parent 2 0 R
+/Resources <<
+/Font 5 0 R
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/CropBox [ 0.0 0.0 612 792 ]
 >>
 endobj
 4 0 obj
 <<
-/BaseFont /Times-Roman /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
+/Length 14982
 >>
+stream
+q
+0.96133751 0.0 0.0 0.96133751 11.830721 29.3061651 cm
+q
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+q
+1 0 0 1 38 739 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 3 Tm
+/F2 20 Tf
+23 TL
+157.73 0 Td
+(AAYUSH BHARADWAJ) Tj
+T*
+-157.73 0 Td
+ET
+Q
+Q
+q
+1 0 0 1 38 730 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 1.6 Tm
+/F1 7.4 Tf
+9 TL
+28.3214 0 Td
+(\0531 \050720\051 841\0555254 \174 aayushchinmay\100gmail\056com \174 linkedin\056com\057in\057aayushbharadwaj \174 github\056com\057Aayushx9 \174 aayushx9\056github\056io\057aayushbharadwaj) Tj
+T*
+-28.3214 0 Td
+ET
+Q
+Q
+q
+1 0 0 1 38 712.5 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 10.5 Tf
+12.5 TL
+(EDUCATION) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 38 711.8 cm
+q
+0.7 w
+1 J
+0 0 0 RG
+n
+0 0 m
+536 0 l
+S
+Q
+Q
+q
+1 0 0 1 38 697.8 cm
+q
+0 0 0 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+q
+1 0 0 1 0 0 cm
+q
+BT
+1 0 0 1 0 1.5 Tm
+11 TL
+/F2 9.5 Tf
+0 0 0 rg
+(University of Colorado Boulder \174) Tj
+/F3 9.5 Tf
+( ) Tj
+/F4 9.5 Tf
+(MS\054 Data Science\072 College of Engineering \046 Applied Science) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 396.64 0 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 1.5 Tm
+/F4 9.5 Tf
+11 TL
+0.5935 0 Td
+(Boulder\054 CO \174 Aug 2025 \055 May 2027) Tj
+T*
+-0.5935 0 Td
+ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 38 675.8 cm
+q
+BT
+1 0 0 1 0 12.5 Tm
+2.911467 Tw
+11 TL
+/F2 9.5 Tf
+0 0 0 rg
+(Coursework\072) Tj
+/F3 9.5 Tf
+( NLP\054 Neural Networks \046 Deep Learning\054 Statistical Learning\054 Machine Learning\054 Data Mining\054 Data Structures \046) Tj
+T*
+0 Tw
+(Algorithms\054 Statistical Methods I \046 II) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 38 673.8 cm
+Q
+q
+1 0 0 1 38 662.8 cm
+q
+0 0 0 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+q
+1 0 0 1 0 0 cm
+q
+BT
+1 0 0 1 0 1.5 Tm
+11 TL
+/F2 9.5 Tf
+0 0 0 rg
+(Birla Institute of Technology\054 Mesra \174) Tj
+/F3 9.5 Tf
+( ) Tj
+/F4 9.5 Tf
+(Integrated MSc\054 Physics) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 396.64 0 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 1.5 Tm
+/F4 9.5 Tf
+11 TL
+34.366 0 Td
+(Ranchi\054 India \174 2020 \055 2025) Tj
+T*
+-34.366 0 Td
+ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 38 640.8 cm
+q
+BT
+1 0 0 1 0 12.5 Tm
+1.874462 Tw
+11 TL
+/F2 9.5 Tf
+0 0 0 rg
+(Coursework\072) Tj
+/F3 9.5 Tf
+( Quantum Mechanics I \046 II\054 Statistical Mechanics\054 Electrodynamics\054 Computational Physics\054 CFD\054 Numerical Methods\054) Tj
+T*
+0 Tw
+(Probability \046 Statistics\054 Data Structures \046 Algorithms\054 C\057C\053\053) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 38 623.3 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 10.5 Tf
+12.5 TL
+(PROFESSIONAL EXPERIENCE) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 38 622.6 cm
+q
+0.7 w
+1 J
+0 0 0 RG
+n
+0 0 m
+536 0 l
+S
+Q
+Q
+q
+1 0 0 1 38 608.6 cm
+q
+0 0 0 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+q
+1 0 0 1 0 0 cm
+q
+BT
+1 0 0 1 0 1.5 Tm
+11 TL
+/F2 9.5 Tf
+0 0 0 rg
+(Honda 99P Labs \174) Tj
+/F3 9.5 Tf
+( ) Tj
+/F4 9.5 Tf
+(AI Engineer \055 Benchmarking Agent Evaluation Layer \050Research\051 Co\055Op) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 360 0 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 1.5 Tm
+/F4 9.5 Tf
+11 TL
+7.166 0 Td
+(Remote\054 Boulder\054 CO \174 Sep 2026 \055 Dec 2026) Tj
+T*
+-7.166 0 Td
+ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 38 586.6 cm
+q
+BT
+1 0 0 1 2 12.5 Tm
+/F3 9.5 Tf
+11.4 TL
+0 0 0 rg
+<7f> Tj
+ET
+0 0 0 rg
+BT
+1 0 0 1 11 12.5 Tm
+/F3 9.5 Tf
+11 TL
+0.025 0 Td
+0.385763 Tw
+(Designed and benchmarked the evaluation layer for an AI agent on a real task\054 scoring across quantitative metrics\054 qualitative judgment\054) Tj
+T*
+0 Tw
+-0.025 0 Td
+(and implicit signals \050retries\054 rewrites\054 abandonment\051 to define what \223good\224 agent performance means before production deployment\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 38 564.6 cm
+q
+BT
+1 0 0 1 2 12.5 Tm
+/F3 9.5 Tf
+11.4 TL
+0 0 0 rg
+<7f> Tj
+ET
+0 0 0 rg
+BT
+1 0 0 1 11 12.5 Tm
+/F3 9.5 Tf
+11 TL
+0.025 0 Td
+1.257071 Tw
+(Constructed a multi\055labeler ground\055truth pipeline with inter\055rater agreement analysis\054 and validated automated scoring harness output) Tj
+T*
+0 Tw
+-0.025 0 Td
+(against human judgment for reliability and reproducibility\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 38 542.6 cm
+q
+BT
+1 0 0 1 2 12.5 Tm
+/F3 9.5 Tf
+11.4 TL
+0 0 0 rg
+<7f> Tj
+ET
+0 0 0 rg
+BT
+1 0 0 1 11 12.5 Tm
+/F3 9.5 Tf
+11 TL
+0.025 0 Td
+0.929433 Tw
+(Benchmarked the data\055analysis evaluator on an 8\055case controlled suite\054 reaching 97\0565\045 dimension\055level accuracy \05039\05740\051 against 50\045) Tj
+T*
+0 Tw
+-0.025 0 Td
+(case\055level agreement \0504\0578\051\054 backed by 39 passing tests across agent\054 evaluator\054 and benchmark modules\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 38 539.6 cm
+Q
+q
+1 0 0 1 38 522.1 cm
+q
+BT
+1 0 0 1 0 2 Tm
+12.5 TL
+/F2 10.5 Tf
+0 0 0 rg
+(PROJECTS \046 RESEARCH EXPERIENCE) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 38 521.4 cm
+q
+0.7 w
+1 J
+0 0 0 RG
+n
+0 0 m
+536 0 l
+S
+Q
+Q
+q
+1 0 0 1 38 507.4 cm
+q
+0 0 0 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+q
+1 0 0 1 0 0 cm
+q
+BT
+1 0 0 1 0 1.5 Tm
+11 TL
+/F2 9.5 Tf
+0 0 0 rg
+(LogIQ\072 Cloud\055Native Anomaly Detection Engine \174) Tj
+/F3 9.5 Tf
+( ) Tj
+/F4 9.5 Tf
+(ML Engineer\054 Personal Project) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 396.64 0 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 1.5 Tm
+/F4 9.5 Tf
+11 TL
+81.581 0 Td
+(Jan \055 Feb 2026) Tj
+T*
+-81.581 0 Td
+ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 38 485.4 cm
+q
+BT
+1 0 0 1 2 12.5 Tm
+/F3 9.5 Tf
+11.4 TL
+0 0 0 rg
+<7f> Tj
+ET
+BT
+1 0 0 1 11 12.5 Tm
+0.025 0 Td
+0.401625 Tw
+11 TL
+/F3 9.5 Tf
+0 0 0 rg
+(Trained a 2\055layer LSTM autoencoder on a 3\055service microservice log simulator \050AUC \076 0\05690 across 15 injected anomaly bursts\051\073 built a) Tj
+T*
+0 Tw
+-0.025 0 Td
+(composite LogIQ Score\054 FastAPI inference\054 and a Streamlit dashboard deployed with Docker\057Kubernetes\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 38 481.4 cm
+Q
+q
+1 0 0 1 38 470.4 cm
+q
+0 0 0 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+q
+1 0 0 1 0 0 cm
+q
+BT
+1 0 0 1 0 1.5 Tm
+11 TL
+/F2 9.5 Tf
+0 0 0 rg
+(Micro\072 Adaptive AI Study Platform \174) Tj
+/F3 9.5 Tf
+( ) Tj
+/F4 9.5 Tf
+(Data Scientist \046 ML Engineer\054 HackCU 12 \050MLH\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 396.64 0 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 1.5 Tm
+/F4 9.5 Tf
+11 TL
+79.4625 0 Td
+(Mar \055 Apr 2026) Tj
+T*
+-79.4625 0 Td
+ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 38 448.4 cm
+q
+BT
+1 0 0 1 2 12.5 Tm
+/F3 9.5 Tf
+11.4 TL
+0 0 0 rg
+<7f> Tj
+ET
+0 0 0 rg
+BT
+1 0 0 1 11 12.5 Tm
+/F3 9.5 Tf
+11 TL
+0.025 0 Td
+3.513042 Tw
+(Engineered a Bayesian mastery\055modeling engine \050Beta\055Bernoulli\051 with full posterior\055inference pipeline\054 credible intervals\054 and) Tj
+T*
+0 Tw
+-0.025 0 Td
+(confidence\055\057speed\055weighted evidence accumulation\073 integrated Canvas API for context\055aware navigation\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 38 444.4 cm
+Q
+q
+1 0 0 1 38 433.4 cm
+q
+0 0 0 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+q
+1 0 0 1 0 0 cm
+q
+BT
+1 0 0 1 0 1.5 Tm
+11 TL
+/F2 9.5 Tf
+0 0 0 rg
+(Will It Chart\072 Hit\055Song Prediction Engine \174) Tj
+/F3 9.5 Tf
+( ) Tj
+/F4 9.5 Tf
+(ML Engineer\054 Personal Project) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 396.64 0 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 1.5 Tm
+/F4 9.5 Tf
+11 TL
+101.1035 0 Td
+(May 2026) Tj
+T*
+-101.1035 0 Td
+ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 38 411.4 cm
+q
+BT
+1 0 0 1 2 12.5 Tm
+/F3 9.5 Tf
+11.4 TL
+0 0 0 rg
+<7f> Tj
+ET
+0 0 0 rg
+BT
+1 0 0 1 11 12.5 Tm
+/F3 9.5 Tf
+11 TL
+0.025 0 Td
+1.520312 Tw
+(Trained an XGBoost model on 114\054000 Spotify tracks \050ROC\055AUC 0\05673\054 5\055fold CV 0\056725\2610\056004\051\073 applied SHAP explainability and) Tj
+T*
+0 Tw
+-0.025 0 Td
+(deployed a live Gradio dashboard with hit\055probability gauge and per\055feature breakdown\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 38 407.4 cm
+Q
+q
+1 0 0 1 38 396.4 cm
+q
+0 0 0 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+q
+1 0 0 1 0 0 cm
+q
+BT
+1 0 0 1 0 1.5 Tm
+11 TL
+/F2 9.5 Tf
+0 0 0 rg
+(GhostHunt\072 Fraudulent Job Posting Detector \174) Tj
+/F3 9.5 Tf
+( ) Tj
+/F4 9.5 Tf
+(ML Engineer\054 Personal Project) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 396.64 0 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 1.5 Tm
+/F4 9.5 Tf
+11 TL
+101.1035 0 Td
+(May 2026) Tj
+T*
+-101.1035 0 Td
+ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 38 374.4 cm
+q
+BT
+1 0 0 1 2 12.5 Tm
+/F3 9.5 Tf
+11.4 TL
+0 0 0 rg
+<7f> Tj
+ET
+0 0 0 rg
+BT
+1 0 0 1 11 12.5 Tm
+/F3 9.5 Tf
+11 TL
+0.025 0 Td
+1.410469 Tw
+(Engineered 18 behavioral features \053 TF\055IDF NLP features\073 trained an XGBoost classifier achieving 87\045 held\055out accuracy\073 applied) Tj
+T*
+0 Tw
+-0.025 0 Td
+(SHAP for per\055prediction interpretability and deployed a live Gradio scoring interface\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 38 370.4 cm
+Q
+q
+1 0 0 1 38 359.4 cm
+q
+0 0 0 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+q
+1 0 0 1 0 0 cm
+q
+BT
+1 0 0 1 0 1.5 Tm
+11 TL
+/F2 9.5 Tf
+0 0 0 rg
+(BubbleBreak\072 Recommender Fairness Simulation \174) Tj
+/F3 9.5 Tf
+( ) Tj
+/F4 9.5 Tf
+(ML Engineer\054 Personal Project) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 396.64 0 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 1.5 Tm
+/F4 9.5 Tf
+11 TL
+100.049 0 Td
+(June 2026) Tj
+T*
+-100.049 0 Td
+ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 38 337.4 cm
+q
+BT
+1 0 0 1 2 12.5 Tm
+/F3 9.5 Tf
+11.4 TL
+0 0 0 rg
+<7f> Tj
+ET
+0 0 0 rg
+BT
+1 0 0 1 11 12.5 Tm
+/F3 9.5 Tf
+11 TL
+0.025 0 Td
+1.276071 Tw
+(Built a 1\054000\055agent\054 90\055day recommendation simulation\073 trained a fairness\055aware PyTorch model reducing filter\055bubble formation by) Tj
+T*
+0 Tw
+-0.025 0 Td
+(34\045 at a 2\0561\045 engagement cost\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 38 333.4 cm
+Q
+q
+1 0 0 1 38 322.4 cm
+q
+0 0 0 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+q
+1 0 0 1 0 0 cm
+q
+BT
+1 0 0 1 0 1.5 Tm
+11 TL
+/F2 9.5 Tf
+0 0 0 rg
+(UXposed\072 Dark\055Pattern Detection \046 Compliance Analytics \174) Tj
+/F3 9.5 Tf
+( ) Tj
+/F4 9.5 Tf
+(ML Engineer\054 Personal Project) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 396.64 0 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 1.5 Tm
+/F4 9.5 Tf
+11 TL
+106.376 0 Td
+(Jul 2026) Tj
+T*
+-106.376 0 Td
+ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 38 300.4 cm
+q
+BT
+1 0 0 1 2 12.5 Tm
+/F3 9.5 Tf
+11.4 TL
+0 0 0 rg
+<7f> Tj
+ET
+0 0 0 rg
+BT
+1 0 0 1 11 12.5 Tm
+/F3 9.5 Tf
+11 TL
+0.025 0 Td
+3.366972 Tw
+(Scraped and classified UI copy across 50 Fortune 500 checkout flows into 8 FTC\057EU DSA dark\055pattern categories\073 built a) Tj
+T*
+0 Tw
+-0.025 0 Td
+(severity\055weighted Manipulation Index dashboard\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 38 296.4 cm
+Q
+q
+1 0 0 1 38 285.4 cm
+q
+0 0 0 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+q
+1 0 0 1 0 0 cm
+q
+BT
+1 0 0 1 0 1.5 Tm
+11 TL
+/F2 9.5 Tf
+0 0 0 rg
+(GitHub Repository Popularity\072 Statistical Analysis \174) Tj
+/F3 9.5 Tf
+( ) Tj
+/F4 9.5 Tf
+(Statistical Researcher\054 STAT 4010\0575010) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 396.64 0 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 1.5 Tm
+/F4 9.5 Tf
+11 TL
+92.6485 0 Td
+(Spring 2026) Tj
+T*
+-92.6485 0 Td
+ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 38 263.4 cm
+q
+BT
+1 0 0 1 2 12.5 Tm
+/F3 9.5 Tf
+11.4 TL
+0 0 0 rg
+<7f> Tj
+ET
+BT
+1 0 0 1 11 12.5 Tm
+0.025 0 Td
+0.577375 Tw
+11 TL
+/F3 9.5 Tf
+0 0 0 rg
+(Fit MLR and Negative Binomial GLM on repo popularity across 2 datasets \050R) Tj
+/F3 7.6 Tf
+4.75 Ts
+(2) Tj
+/F3 9.5 Tf
+0 Ts
+( \075 0\05661\0570\05676\073 AIC 7\054487 vs\056 Poisson 74\054851\051\073 confirmed) Tj
+T*
+0 Tw
+-0.025 0 Td
+(language effects via ANOVA\057Kruskal\055Wallis\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 38 259.4 cm
+Q
+q
+1 0 0 1 38 248.4 cm
+q
+0 0 0 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+q
+1 0 0 1 0 0 cm
+q
+BT
+1 0 0 1 0 1.5 Tm
+11 TL
+/F2 9.5 Tf
+0 0 0 rg
+(CMB Dipole Anisotropy \046 FIRAS Analysis\072 MSc Thesis \174) Tj
+/F3 9.5 Tf
+( ) Tj
+/F4 9.5 Tf
+(Researcher\054 BIT Mesra) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 396.64 0 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 1.5 Tm
+/F4 9.5 Tf
+11 TL
+120.36 0 Td
+(2025) Tj
+T*
+-120.36 0 Td
+ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 38 226.4 cm
+q
+BT
+1 0 0 1 2 12.5 Tm
+/F3 9.5 Tf
+11.4 TL
+0 0 0 rg
+<7f> Tj
+ET
+0 0 0 rg
+BT
+1 0 0 1 11 12.5 Tm
+/F3 9.5 Tf
+11 TL
+0.025 0 Td
+0.748933 Tw
+(Performed blackbody radiation inversion on COBE\057FIRAS data using numerical methods and statistical modeling\073 derived an observer) Tj
+T*
+0 Tw
+-0.025 0 Td
+(velocity of 408\0565 km\057s\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 38 222.4 cm
+Q
+q
+1 0 0 1 38 204.9 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 10.5 Tf
+12.5 TL
+(ADDITIONAL PROJECTS) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 38 204.2 cm
+q
+0.7 w
+1 J
+0 0 0 RG
+n
+0 0 m
+536 0 l
+S
+Q
+Q
+q
+1 0 0 1 38 146.2 cm
+q
+BT
+1 0 0 1 0 45.5 Tm
+1.574321 Tw
+11 TL
+/F2 9.5 Tf
+0 0 0 rg
+(CrispAI) Tj
+/F3 9.5 Tf
+( \050real\055time speech enhancement transformer on Microsoft\222s DNS Challenge data\054 PESQ 3\0562\051\073 ) Tj
+/F2 9.5 Tf
+(DrawQuery) Tj
+/F3 9.5 Tf
+( \050vision transformer) Tj
+T*
+0 Tw
+0.923111 Tw
+(turning hand\055drawn ER diagrams into SQL DDL in under 3 s\051\073 ) Tj
+/F2 9.5 Tf
+(SceneScript) Tj
+/F3 9.5 Tf
+( \050CLIP \053 LLM timestamped video summaries\051\073 ) Tj
+/F2 9.5 Tf
+(ClinsightAI) Tj
+/F3 9.5 Tf
+T*
+0 Tw
+0.62975 Tw
+(\050healthcare decision intelligence with PCA\055based clustering\051\073 ) Tj
+/F2 9.5 Tf
+(NFL Data Mining) Tj
+/F3 9.5 Tf
+( \050ETL and game\055outcome classification\051\073 ) Tj
+/F2 9.5 Tf
+(Campus Event) Tj
+T*
+0 Tw
+2.046967 Tw
+(Scheduler \046 Dijkstra\222s Algorithm) Tj
+/F3 9.5 Tf
+( \050heaps\054 balanced trees\054 hash maps\051\073 ) Tj
+/F2 9.5 Tf
+(NASA Exoplanet Analysis) Tj
+/F3 9.5 Tf
+( \050EDA and bootstrap hypothesis) Tj
+T*
+0 Tw
+(testing\051\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 38 128.7 cm
+q
+BT
+1 0 0 1 0 2 Tm
+12.5 TL
+/F2 10.5 Tf
+0 0 0 rg
+(SKILLS\054 CERTIFICATIONS \046 HONORS) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 38 128 cm
+q
+0.7 w
+1 J
+0 0 0 RG
+n
+0 0 m
+536 0 l
+S
+Q
+Q
+q
+1 0 0 1 38 103 cm
+q
+Q
+Q
+q
+1 0 0 1 38 81 cm
+q
+Q
+Q
+q
+1 0 0 1 38 70 cm
+q
+Q
+Q
+q
+1 0 0 1 38 59 cm
+q
+Q
+Q
+q
+1 0 0 1 38 37 cm
+q
+Q
+Q
+Q
+q
+0.0 -200 612 1200 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+q
+1 0 0 1 38 91.4 cm
+q
+BT
+1 0 0 1 0 23.5 Tm
+0.570625 Tw
+11 TL
+/F2-0 9.5 Tf
+0 0 0 rg
+(Languages \046 Tools\072) Tj
+/F3-0 9.5 Tf
+( Python\054 R\054 SQL\054 C\054 C\053\053\054 MATLAB\054 Pandas\054 NumPy\054 Scikit\055learn\054 FastAPI\054 Streamlit\054 Gradio\054 Docker\054 Kubernetes\054) Tj
+T*
+0 Tw
+2.31625 Tw
+(containers\054 Git\054 CI\057CD\054 infrastructure as code\054 REST APIs\054 API development\054 Azure\054 AWS\054 Amazon Bedrock\054 MCP servers\054 DSA\054) Tj
+T*
+0 Tw
+(distributed systems) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 38 58.4 cm
+q
+BT
+1 0 0 1 0 23.5 Tm
+-0.081033 Tw
+11 TL
+/F2-0 9.5 Tf
+0 0 0 rg
+(AI \057 ML\072) Tj
+/F3-0 9.5 Tf
+( artificial intelligence\054 PyTorch\054 Transformers\054 LSTM autoencoders\054 XGBoost\054 SHAP\054 recommender systems\054 LLM systems\054 RAG\054) Tj
+T*
+0 Tw
+2.440857 Tw
+(agent systems\054 agent workflows\054 AI agent orchestration\054 LangGraph\054 pgvector\054 knowledge graphs\054 multimodal AI\054 agent evaluation\054) Tj
+T*
+0 Tw
+(responsible AI) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 38 36.4 cm
+q
+BT
+1 0 0 1 0 12.5 Tm
+0.571933 Tw
+11 TL
+/F2-0 9.5 Tf
+0 0 0 rg
+(Engineering \046 Data\072) Tj
+/F3-0 9.5 Tf
+( cloud architecture\054 event\055driven architecture\054 data pipelines\054 data integration\054 data quality\054 domain modeling\054 legacy) Tj
+T*
+0 Tw
+(system integration\054 automated testing\054 regression testing\054 observability\054 security compliance\054 production delivery) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 38 25.4 cm
+q
+BT
+1 0 0 1 0 1.5 Tm
+11 TL
+/F2-0 9.5 Tf
+0 0 0 rg
+(Statistics\072) Tj
+/F3-0 9.5 Tf
+( Bayesian inference\054 GLMs \050Poisson\054 NB\051\054 MLR\054 ANOVA\054 hypothesis testing\054 bootstrapping\054 PCA\054 cross\055validation) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 38 14.4 cm
+q
+BT
+1 0 0 1 0 1.5 Tm
+11 TL
+/F2-0 9.5 Tf
+0 0 0 rg
+(Scientific Computing\072) Tj
+/F3-0 9.5 Tf
+( Numerical methods\054 PDEs\054 simulation\054 computational physics\054 CFD\054 quantum \046 statistical mechanics) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 38 -7.6 cm
+q
+BT
+1 0 0 1 0 12.5 Tm
+1.574389 Tw
+11 TL
+/F2-0 9.5 Tf
+0 0 0 rg
+(Certifications \046 Honors\072) Tj
+/F3-0 9.5 Tf
+( Azure MLOps \046 GenAI \050certified\051\073 AWS Analytics \046 ML \050certified\051\073 1st\054 CFD Analysis\054 SAE ISS ADC\073) Tj
+T*
+0 Tw
+(Co\055Head\054 Astronomy \046 Astrophysics Club) Tj
+T*
+ET
+Q
+Q
+Q
+Q
+
+endstream
 endobj
 5 0 obj
 <<
-/BaseFont /Times-Italic /Encoding /WinAnsiEncoding /Name /F4 /Subtype /Type1 /Type /Font
+/F1 6 0 R
+/F1-0 11 0 R
+/F2 7 0 R
+/F2-0 12 0 R
+/F3 8 0 R
+/F3-0 13 0 R
+/F4 9 0 R
 >>
 endobj
 6 0 obj
 <<
-/Contents 10 0 R /MediaBox [ 0 0 612 792 ] /Parent 9 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 7 0 obj
 <<
-/PageMode /UseNone /Pages 9 0 R /Type /Catalog
+/BaseFont /Times-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 8 0 obj
 <<
-/Author (Aayush Bharadwaj) /CreationDate (D:20260930171005+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20260930171005+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (\(unspecified\)) /Title (Aayush Bharadwaj - Resume) /Trapped /False
+/BaseFont /Times-Roman
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 9 0 obj
 <<
-/Count 1 /Kids [ 6 0 R ] /Type /Pages
+/BaseFont /Times-Italic
+/Encoding /WinAnsiEncoding
+/Name /F4
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 10 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 4536
+/Author (Aayush Bharadwaj)
+/CreationDate (D\07220261212165900\05300\04700\047)
+/Creator (\050unspecified\051)
+/Keywords ()
+/ModDate (D\07220261212165900\05300\04700\047)
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Subject (\050unspecified\051)
+/Title (Aayush Bharadwaj \055 Resume)
+/Trapped /False
+>>
+endobj
+11 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+12 0 obj
+<<
+/BaseFont /Times-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+13 0 obj
+<<
+/BaseFont /Times-Roman
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+14 0 obj
+<<
+/Length 11882
 >>
 stream
-Gb!#^CNJLVP5X7P,/6g,HWslL+<K@D)_2#.1P9N_kW?*_r_c8j<*Mm34m_=NrUG6?,TaD1GWajM)st("O&B!?ace*YA<D^uQN$8'M9[GiH>\jVdptpK]iq>UJ9mE'J%i83.r-^VCtAFQGPZ'DX<q:kS"$HuI!rQUXArJ!dik5cdY[;hcaWEJSR&`M\,3f7lN`l+VoaGX9jaMTUo#7)k;uTa:$0(Jid\AU6_9n$W)_A(YY9M[AQ?uEZgQb7M,,K@/\3rVg?-WbC=TGD@lni0(C@@hdtP8-iDQcVHbL1DW-Zi(B*&h)8md;Moi-XC`Keo+8;)IG^>k*]aqjePT6KtM+77=/5MFZY[#,p^\mB16i=,D-T.]!'oAX,+gp2)dU4!'#f[Y<6WDh$h)nk[KN]ZK4?gY@sg7\=e+YKbJZm;R3i%KN\)XhsMg"JNU7_;O"(V[3s!"9)R9Z+lkQj=,Ki*#X#gVqCg5,XT_Tt6FZWj3@.1[7@o"ER%S(?L*#'De&e4/8I]o7Y72p!&WBYsDZX#o\._L7\=]_ZY!4H,O#K=.tk8$Kq&Qgc,e.o[d/.^us=d]UNmqD0q=dC[G`AeZRZmeX_q'25kR*TXae;Z!odoThDZMO3Qj^TRd*KpR'5m>k.#XZ\CHLJ)5pN-r3`d+!nCgSsnt[0Jquck(sB5-f_7*=J@<W9EQ`,&=,%aS;Bq9RIY=Ip?8@2(m6sN[%/l#cBiO:jBe-"P"0YIH'BF<QDq,q[E6l^fcC)jArF`+WK/"prC9%rCnCnbr/Iq(VNO2@5K#[i4O`ee88f(AFRp5J/(6o!#]]esPOh1Q5gncH1MF:#V92G<"/gGS9P7L43/p<3UDoStY:pnbO9mTqVOdsSrd>VS(uB/aIh,.YEtN$[&r,rm,/f(+(I!Muk,^k^5^HQGq5[=ComolFN,u]k$?9Wk2B4pL!i,Q(@CcQ&7h?Rcd8We>^f9iQqo&+4%]OO'q=sIcb2@sO`7qLgZi2iI*KI;KHfHijf>T%c%""aun#Fi`,nW'ekKripG4-B(a$g^=K%fT8%E((,Mi'L=U/8^[hu463]D^4%!KCUsg@,k5q*aXUL)K[P7$)3I1BHksp8\88Ck<Y/k@qGWa;G$lGkuKtj0[#fbNq@-h?8lT9kN@.T#oPq2cd9CG7;)Za<5D>#H@)A8\:["MM*I2gTh_9k%D43I*Pb:oLY>adpL5aPL,&;!<jb^Tot9)ef\=sC<i>CW>Feu-bL]s;u2\&<cP(n8Qs7fdIDg`_><*agn-5SVP0W[QH5,Yb)"(O62D]*/*;/l-T<CZ%jj#5,4?+Xr(0R:6ko3*OCMFHC!AVagb2&b2n!"]8!/kIol:eP9P./-"Q/b)7$uD%iddgAP^uqKSG4iLU(n2AI6N<)Vn%T_rr64/dFW9DS!NbV-UNi%3mt1(AKGB^&r<Lq&4,n5b!Wpqo@\_)(!Ai]$#E$;GpTG/@S't&6qUcF*$YLrAQlSLLerO,M*-]^3X`(G%P\kopcZbUnE_=eM7HHM+>%UNItI`QmGZ;TX\"hNQH6o\W]51O$0D8_Eb`j#o'!9jc=@?t)"km3GLX1uqfM,QlA&tcgM]T[K4s-A$5O)FgojrtdH61&=KmDRb%(PB6D(tck70Cb(6Sco\O`GdoGqGTMF*da0Md%r4amPS.Wd;@RQI-Ob^-o"#)p)Wau6?R0\^I-Tk(,c[IYXERLoXRCrFs5TedN]/p2+U[mZan1gef`WD)^oPDs$p/AFIIJaF#C+p7g_:>Bb.qCaV)D0&FGQ@lt`)tQEh#>QG+ZLm:sB7*SX@e<KuToP'VPW'0$N!ElU0UtGl,0enO*s9i"_C;\pDCo@o=<c>;(T8r2On^4/ioumW\rh1ePLJF[WC3tCH&i)>*T``t([grs*V4Y'\6lO=Om.9+(JsR1/\/Wj+Y:f!s!!D?<<9-^K`)#"?O6*9=p0qu5r;j%I!?[sSSB*DeJe(H+p$o`3&qKF#'VAB?B2i:2+X=9c7s+8B]PcdpSgLO/qGO@X=?m$52_AB$\#WH3Kol0S,kCl8V'3[emOs*$NZp18OZ3^"34,F1<@?Xe237UG!c$S'%(.'LGS&`(mWQ,QI;tl9/U'qnAr6$"9QciFi8h35O3=4C8rMq4-:.G#%o0>Q,t+N7GJ9lJl(7%\\@5Dih6PL[k?t=`k't)qhY8X_05d93lnnc-b<,WAK8PI6T3T3!P>h1eQTXpmf7cY*9-\<"LqHK(?"%gH:WO53K&D`dYMK^\#d/LRO4$S-r[GeAI2H^"i<d]SI2^4=`)^uE[nCD!2BJ/hehPrDEr91At:qdXP5uVmZ?Lj35F!d<6l_$Dg5A\^_HMh&\a-GLg#S`!]Z![C=Tl9k>JWJ"E.iu"W+-p"jPs$dJZon>O@$;T:S=Le:&o!Ip'S,(O69+T-kiWo7.S7YL/Sh35J!\8=&In/\-?=0\;EDRQn3]ZYZu14JlnpKgKDQ15iXi<rsSBO#/l#oXj;AZ.g8sbj^'$$=4k'<6Z+Y$/S""<oKZOo+tTO^op$#CP"uWX<'_,&?_F9)4U/^\2;gtHa[,e*5MTcpsAcZKI;gG]%4.o&q5/(d=/uN?Tpp03o`3s6mE!]L+7u/i42ZQPr)P-,kSE.h5JmuSD!,p*6I1gWp?/Jqp.R9jYRs(e#NK$aC7K=kc3L4[TW,4SB9LEKn311:&#Yue#[X[RGiq%8X+IXP3[Zg'V5<U$r6mdVqRi?HNnf?kmGH*j^=@s1UF.50<B^Y2dPHiLnA2HXP3o^5!;j!keB(/q"Ors9DY9Z/!AZ0:h3[;\5O6Yf?I2mj"-R&D?4^_oB-,(1$u!iW9k:VH#Ob$AuhjlI[XG`)Prr@H\mP9L\b6Go]]R%G_fGe3mTPF4A%Ah5mR8'>=e4Ka`J:dpF3FQ6nLHlFA@2?W&o0bpYiWlFIWU7ausC7lm!fb.ds%=Zdi(n?]%\!CF\V%Ujd,K`A+`gon"rkS?^geL=Ipag0b7#eYR)HTW!cn^:]>!&"<N9frKE2:3UX3G)HeJ:YZ9;NFe\Bq"6+KD7-D2QFR1c37]PD(hRV1T[s-c>GGb6XlF8XF-WHo*GN`(aa)8u3`BIo<%upj_'NmU"<Kl)[e@ZYaYr(@M,\(j(2l=_i$[#fP1#3cfKH)q9`GF,gosNsR2_bq_KVqme6>YY9<3$B9#2e&X;`b3@Mu:@]jrQ&$KaU,o,Q7QE]+$mUi`L;\Q@D_E)1sVo(5rcQ/;bFd:4a:]?r$_pZWQ.,OtasbWD/(e5^K&0]B#gaqA<ApN576\`4.+5Ok<e9c!;r0].TX=as?91VSa$/^F9080?Ru[#qJ\TA'selZK++Cu,o?IW4+"5e/e4Hmf,r7o?9\r=/fkiMUaFeiPHWc7#PPji@li]7\:Iqj7I1h-lCfbMtC#C4]j@Ou\tOT2-eh&:,^Va=CU]W$>_2FLsXu$:ii7:m9RE=fqY12RhH.p*[gkiO\(Jb20RD2@`F*C7'@rYt;@#Nf.Z,X>R*UnI=JGV6Sd)$@CVB69Jmq.>dpcOE!$\Y^4^6$^r_B2$A"_<d+r#BU7JiQmm0]`nX#i:j%@Af^05&^%#/LELWAnI,&<t-f%2GJ'DQ1g,G-UV6RE!a9V.BW`I<o.m61X'c-ZnTjR=EAk9TI!LE=F/BaPJr]6]iGCV?2lh[;El/"F[4W-j_%2EOQB%7dkLFD]t?u@k8TY"`/_EBX';#,,\=?Z!k\H?*7X;.<FI^?%h]?tB&MESnIP6H>r/Nag!^@VbZE.%qrSa.&]DH.*,DIn\f_5\p84hu$NG61k/KABTnp+<HQ`,J8m`DU^c$M?&2@a!5?^40uR6_73EDJ,$=HtNSHac2+0GDk#GgCt,Li3M%mh_u,u4\cHTML`P+!sXp4-Pm=n[)AsB$ZmQUH9\,@2p#mRom7M/FnJ)!;3^U8@Tokm-nFjS-?ZfYk/.c<YoN'p;r4O>ZMC\$aS<7D?naL;di2$XkPaDZ0A\Y"\A#Nq]p;DES38Q#YXJB!(RJ<bVX5A"P<l/Zpn`sA'F!`mf1q&N&:S<>aP^1='(PS`UHt77ADj&1.,YPsl5*!G.t`$VDH0^Dpmn8+7Z4P-=>@t4Ki.96(pr*kH1]8$(VY4F)c*sgN@279b^&g"rLMh*)nQ<A!XMWO>joM3&4+L[0*+3k>H>00,IOotCg(a8>KrpdF8L%dH+;I0\qW+VZDBcZrUHHr%[HE,6hc=oD8D6_/(\6D[b?*H\R1;9ms]]OTtT*J0Q)iIa7DCK/i8IAD^8tu%f5MgjlTR)kO$f9mS-k<;01JNK_AM^ZXL/G!=)?DHF_P9^sgu]#D4nD;.s!?:S8Y2)Mn&f:b$CO5_W:j48$YFfPpQJZkomMfI6p=QEO=t%f>)`Hn:jCcYa9.[p9kFqSBdHnUl%lr[ct)HN-f]Xl&b3d_`Hem$d<N^1B6,p']_OP=`4),to-l;&CVV]W:',T"C$YZ7dt$\D3U!`Vn6J%"K2Ol)Nrq`^a*4*#_rX-5dq&g`H./\?Xfar"/[pW,a&8&#915R+@Gd#5u(h,^"]dqT)G(mXG6R',9R~>endstream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 38 739 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 20 Tf 23 TL 157.73 0 Td (AAYUSH BHARADWAJ) Tj T* -157.73 0 Td ET
+Q
+Q
+q
+1 0 0 1 38 730 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.6 Tm /F1 7.4 Tf 9 TL 28.3214 0 Td (+1 \(720\) 841-5254 | aayushchinmay@gmail.com | linkedin.com/in/aayushbharadwaj | github.com/Aayushx9 | aayushx9.github.io/aayushbharadwaj) Tj T* -28.3214 0 Td ET
+Q
+Q
+q
+1 0 0 1 38 712.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F2 10.5 Tf 12.5 TL (EDUCATION) Tj T* ET
+Q
+Q
+q
+1 0 0 1 38 711.8 cm
+q
+.7 w
+1 J
+0 0 0 RG
+n 0 0 m 536 0 l S
+Q
+Q
+q
+1 0 0 1 38 697.8 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+BT 1 0 0 1 0 1.5 Tm 11 TL /F2 9.5 Tf 0 0 0 rg (University of Colorado Boulder |) Tj /F3 9.5 Tf ( ) Tj /F4 9.5 Tf (MS, Data Science: College of Engineering & Applied Science) Tj T* ET
+Q
+Q
+q
+1 0 0 1 396.64 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.5 Tm /F4 9.5 Tf 11 TL .5935 0 Td (Boulder, CO | Aug 2025 - May 2027) Tj T* -0.5935 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 38 675.8 cm
+q
+BT 1 0 0 1 0 12.5 Tm 2.911467 Tw 11 TL /F2 9.5 Tf 0 0 0 rg (Coursework:) Tj /F3 9.5 Tf ( NLP, Neural Networks & Deep Learning, Statistical Learning, Machine Learning, Data Mining, Data Structures &) Tj T* 0 Tw (Algorithms, Statistical Methods I & II) Tj T* ET
+Q
+Q
+q
+1 0 0 1 38 673.8 cm
+Q
+q
+1 0 0 1 38 662.8 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+BT 1 0 0 1 0 1.5 Tm 11 TL /F2 9.5 Tf 0 0 0 rg (Birla Institute of Technology, Mesra |) Tj /F3 9.5 Tf ( ) Tj /F4 9.5 Tf (Integrated MSc, Physics) Tj T* ET
+Q
+Q
+q
+1 0 0 1 396.64 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.5 Tm /F4 9.5 Tf 11 TL 34.366 0 Td (Ranchi, India | 2020 - 2025) Tj T* -34.366 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 38 640.8 cm
+q
+BT 1 0 0 1 0 12.5 Tm 1.874462 Tw 11 TL /F2 9.5 Tf 0 0 0 rg (Coursework:) Tj /F3 9.5 Tf ( Quantum Mechanics I & II, Statistical Mechanics, Electrodynamics, Computational Physics, CFD, Numerical Methods,) Tj T* 0 Tw (Probability & Statistics, Data Structures & Algorithms, C/C++) Tj T* ET
+Q
+Q
+q
+1 0 0 1 38 623.3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F2 10.5 Tf 12.5 TL (PROFESSIONAL EXPERIENCE) Tj T* ET
+Q
+Q
+q
+1 0 0 1 38 622.6 cm
+q
+.7 w
+1 J
+0 0 0 RG
+n 0 0 m 536 0 l S
+Q
+Q
+q
+1 0 0 1 38 608.6 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+BT 1 0 0 1 0 1.5 Tm 11 TL /F2 9.5 Tf 0 0 0 rg (Honda 99P Labs |) Tj /F3 9.5 Tf ( ) Tj /F4 9.5 Tf (AI Engineer - Benchmarking Agent Evaluation Layer \(Research\) Co-Op) Tj T* ET
+Q
+Q
+q
+1 0 0 1 360 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.5 Tm /F4 9.5 Tf 11 TL 7.166 0 Td (Remote, Boulder, CO | Sep 2026 - Dec 2026) Tj T* -7.166 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 38 586.6 cm
+q
+BT 1 0 0 1 2 12.5 Tm /F3 9.5 Tf 11.4 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 12.5 Tm /F3 9.5 Tf 11 TL .025 0 Td .385763 Tw (Designed and benchmarked the evaluation layer for an AI agent on a real task, scoring across quantitative metrics, qualitative judgment,) Tj T* 0 Tw -0.025 0 Td (and implicit signals \(retries, rewrites, abandonment\) to define what \223good\224 agent performance means before production deployment.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 38 564.6 cm
+q
+BT 1 0 0 1 2 12.5 Tm /F3 9.5 Tf 11.4 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 12.5 Tm /F3 9.5 Tf 11 TL .025 0 Td 1.257071 Tw (Constructed a multi-labeler ground-truth pipeline with inter-rater agreement analysis, and validated automated scoring harness output) Tj T* 0 Tw -0.025 0 Td (against human judgment for reliability and reproducibility.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 38 542.6 cm
+q
+BT 1 0 0 1 2 12.5 Tm /F3 9.5 Tf 11.4 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 12.5 Tm /F3 9.5 Tf 11 TL .025 0 Td .929433 Tw (Benchmarked the data-analysis evaluator on an 8-case controlled suite, reaching 97.5% dimension-level accuracy \(39/40\) against 50%) Tj T* 0 Tw -0.025 0 Td (case-level agreement \(4/8\), backed by 39 passing tests across agent, evaluator, and benchmark modules.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 38 539.6 cm
+Q
+q
+1 0 0 1 38 522.1 cm
+q
+BT 1 0 0 1 0 2 Tm 12.5 TL /F2 10.5 Tf 0 0 0 rg (PROJECTS & RESEARCH EXPERIENCE) Tj T* ET
+Q
+Q
+q
+1 0 0 1 38 521.4 cm
+q
+.7 w
+1 J
+0 0 0 RG
+n 0 0 m 536 0 l S
+Q
+Q
+q
+1 0 0 1 38 507.4 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+BT 1 0 0 1 0 1.5 Tm 11 TL /F2 9.5 Tf 0 0 0 rg (LogIQ: Cloud-Native Anomaly Detection Engine |) Tj /F3 9.5 Tf ( ) Tj /F4 9.5 Tf (ML Engineer, Personal Project) Tj T* ET
+Q
+Q
+q
+1 0 0 1 396.64 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.5 Tm /F4 9.5 Tf 11 TL 81.581 0 Td (Jan - Feb 2026) Tj T* -81.581 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 38 485.4 cm
+q
+BT 1 0 0 1 2 12.5 Tm /F3 9.5 Tf 11.4 TL 0 0 0 rg (\177) Tj ET
+BT 1 0 0 1 11 12.5 Tm .025 0 Td .401625 Tw 11 TL /F3 9.5 Tf 0 0 0 rg (Trained a 2-layer LSTM autoencoder on a 3-service microservice log simulator \(AUC > 0.90 across 15 injected anomaly bursts\); built a) Tj T* 0 Tw -0.025 0 Td (composite LogIQ Score, FastAPI inference, and a Streamlit dashboard deployed with Docker/Kubernetes.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 38 481.4 cm
+Q
+q
+1 0 0 1 38 470.4 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+BT 1 0 0 1 0 1.5 Tm 11 TL /F2 9.5 Tf 0 0 0 rg (Micro: Adaptive AI Study Platform |) Tj /F3 9.5 Tf ( ) Tj /F4 9.5 Tf (Data Scientist & ML Engineer, HackCU 12 \(MLH\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 396.64 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.5 Tm /F4 9.5 Tf 11 TL 79.4625 0 Td (Mar - Apr 2026) Tj T* -79.4625 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 38 448.4 cm
+q
+BT 1 0 0 1 2 12.5 Tm /F3 9.5 Tf 11.4 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 12.5 Tm /F3 9.5 Tf 11 TL .025 0 Td 3.513042 Tw (Engineered a Bayesian mastery-modeling engine \(Beta-Bernoulli\) with full posterior-inference pipeline, credible intervals, and) Tj T* 0 Tw -0.025 0 Td (confidence-/speed-weighted evidence accumulation; integrated Canvas API for context-aware navigation.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 38 444.4 cm
+Q
+q
+1 0 0 1 38 433.4 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+BT 1 0 0 1 0 1.5 Tm 11 TL /F2 9.5 Tf 0 0 0 rg (Will It Chart: Hit-Song Prediction Engine |) Tj /F3 9.5 Tf ( ) Tj /F4 9.5 Tf (ML Engineer, Personal Project) Tj T* ET
+Q
+Q
+q
+1 0 0 1 396.64 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.5 Tm /F4 9.5 Tf 11 TL 101.1035 0 Td (May 2026) Tj T* -101.1035 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 38 411.4 cm
+q
+BT 1 0 0 1 2 12.5 Tm /F3 9.5 Tf 11.4 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 12.5 Tm /F3 9.5 Tf 11 TL .025 0 Td 1.520312 Tw (Trained an XGBoost model on 114,000 Spotify tracks \(ROC-AUC 0.73, 5-fold CV 0.725\2610.004\); applied SHAP explainability and) Tj T* 0 Tw -0.025 0 Td (deployed a live Gradio dashboard with hit-probability gauge and per-feature breakdown.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 38 407.4 cm
+Q
+q
+1 0 0 1 38 396.4 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+BT 1 0 0 1 0 1.5 Tm 11 TL /F2 9.5 Tf 0 0 0 rg (GhostHunt: Fraudulent Job Posting Detector |) Tj /F3 9.5 Tf ( ) Tj /F4 9.5 Tf (ML Engineer, Personal Project) Tj T* ET
+Q
+Q
+q
+1 0 0 1 396.64 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.5 Tm /F4 9.5 Tf 11 TL 101.1035 0 Td (May 2026) Tj T* -101.1035 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 38 374.4 cm
+q
+BT 1 0 0 1 2 12.5 Tm /F3 9.5 Tf 11.4 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 12.5 Tm /F3 9.5 Tf 11 TL .025 0 Td 1.410469 Tw (Engineered 18 behavioral features + TF-IDF NLP features; trained an XGBoost classifier achieving 87% held-out accuracy; applied) Tj T* 0 Tw -0.025 0 Td (SHAP for per-prediction interpretability and deployed a live Gradio scoring interface.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 38 370.4 cm
+Q
+q
+1 0 0 1 38 359.4 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+BT 1 0 0 1 0 1.5 Tm 11 TL /F2 9.5 Tf 0 0 0 rg (BubbleBreak: Recommender Fairness Simulation |) Tj /F3 9.5 Tf ( ) Tj /F4 9.5 Tf (ML Engineer, Personal Project) Tj T* ET
+Q
+Q
+q
+1 0 0 1 396.64 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.5 Tm /F4 9.5 Tf 11 TL 100.049 0 Td (June 2026) Tj T* -100.049 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 38 337.4 cm
+q
+BT 1 0 0 1 2 12.5 Tm /F3 9.5 Tf 11.4 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 12.5 Tm /F3 9.5 Tf 11 TL .025 0 Td 1.276071 Tw (Built a 1,000-agent, 90-day recommendation simulation; trained a fairness-aware PyTorch model reducing filter-bubble formation by) Tj T* 0 Tw -0.025 0 Td (34% at a 2.1% engagement cost.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 38 333.4 cm
+Q
+q
+1 0 0 1 38 322.4 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+BT 1 0 0 1 0 1.5 Tm 11 TL /F2 9.5 Tf 0 0 0 rg (UXposed: Dark-Pattern Detection & Compliance Analytics |) Tj /F3 9.5 Tf ( ) Tj /F4 9.5 Tf (ML Engineer, Personal Project) Tj T* ET
+Q
+Q
+q
+1 0 0 1 396.64 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.5 Tm /F4 9.5 Tf 11 TL 106.376 0 Td (Jul 2026) Tj T* -106.376 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 38 300.4 cm
+q
+BT 1 0 0 1 2 12.5 Tm /F3 9.5 Tf 11.4 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 12.5 Tm /F3 9.5 Tf 11 TL .025 0 Td 3.366972 Tw (Scraped and classified UI copy across 50 Fortune 500 checkout flows into 8 FTC/EU DSA dark-pattern categories; built a) Tj T* 0 Tw -0.025 0 Td (severity-weighted Manipulation Index dashboard.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 38 296.4 cm
+Q
+q
+1 0 0 1 38 285.4 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+BT 1 0 0 1 0 1.5 Tm 11 TL /F2 9.5 Tf 0 0 0 rg (GitHub Repository Popularity: Statistical Analysis |) Tj /F3 9.5 Tf ( ) Tj /F4 9.5 Tf (Statistical Researcher, STAT 4010/5010) Tj T* ET
+Q
+Q
+q
+1 0 0 1 396.64 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.5 Tm /F4 9.5 Tf 11 TL 92.6485 0 Td (Spring 2026) Tj T* -92.6485 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 38 263.4 cm
+q
+BT 1 0 0 1 2 12.5 Tm /F3 9.5 Tf 11.4 TL 0 0 0 rg (\177) Tj ET
+BT 1 0 0 1 11 12.5 Tm .025 0 Td .577375 Tw 11 TL /F3 9.5 Tf 0 0 0 rg (Fit MLR and Negative Binomial GLM on repo popularity across 2 datasets \(R) Tj /F3 7.6 Tf 4.75 Ts (2) Tj /F3 9.5 Tf 0 Ts ( = 0.61/0.76; AIC 7,487 vs. Poisson 74,851\); confirmed) Tj T* 0 Tw -0.025 0 Td (language effects via ANOVA/Kruskal-Wallis.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 38 259.4 cm
+Q
+q
+1 0 0 1 38 248.4 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+BT 1 0 0 1 0 1.5 Tm 11 TL /F2 9.5 Tf 0 0 0 rg (CMB Dipole Anisotropy & FIRAS Analysis: MSc Thesis |) Tj /F3 9.5 Tf ( ) Tj /F4 9.5 Tf (Researcher, BIT Mesra) Tj T* ET
+Q
+Q
+q
+1 0 0 1 396.64 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.5 Tm /F4 9.5 Tf 11 TL 120.36 0 Td (2025) Tj T* -120.36 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 38 226.4 cm
+q
+BT 1 0 0 1 2 12.5 Tm /F3 9.5 Tf 11.4 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 12.5 Tm /F3 9.5 Tf 11 TL .025 0 Td .748933 Tw (Performed blackbody radiation inversion on COBE/FIRAS data using numerical methods and statistical modeling; derived an observer) Tj T* 0 Tw -0.025 0 Td (velocity of 408.5 km/s.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 38 222.4 cm
+Q
+q
+1 0 0 1 38 204.9 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F2 10.5 Tf 12.5 TL (ADDITIONAL PROJECTS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 38 204.2 cm
+q
+.7 w
+1 J
+0 0 0 RG
+n 0 0 m 536 0 l S
+Q
+Q
+q
+1 0 0 1 38 146.2 cm
+q
+BT 1 0 0 1 0 45.5 Tm 1.574321 Tw 11 TL /F2 9.5 Tf 0 0 0 rg (CrispAI) Tj /F3 9.5 Tf ( \(real-time speech enhancement transformer on Microsoft\222s DNS Challenge data, PESQ 3.2\); ) Tj /F2 9.5 Tf (DrawQuery) Tj /F3 9.5 Tf ( \(vision transformer) Tj T* 0 Tw .923111 Tw (turning hand-drawn ER diagrams into SQL DDL in under 3 s\); ) Tj /F2 9.5 Tf (SceneScript) Tj /F3 9.5 Tf ( \(CLIP + LLM timestamped video summaries\); ) Tj /F2 9.5 Tf (ClinsightAI) Tj /F3 9.5 Tf  T* 0 Tw .62975 Tw (\(healthcare decision intelligence with PCA-based clustering\); ) Tj /F2 9.5 Tf (NFL Data Mining) Tj /F3 9.5 Tf ( \(ETL and game-outcome classification\); ) Tj /F2 9.5 Tf (Campus Event) Tj T* 0 Tw 2.046967 Tw (Scheduler & Dijkstra\222s Algorithm) Tj /F3 9.5 Tf ( \(heaps, balanced trees, hash maps\); ) Tj /F2 9.5 Tf (NASA Exoplanet Analysis) Tj /F3 9.5 Tf ( \(EDA and bootstrap hypothesis) Tj T* 0 Tw (testing\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 38 128.7 cm
+q
+BT 1 0 0 1 0 2 Tm 12.5 TL /F2 10.5 Tf 0 0 0 rg (SKILLS, CERTIFICATIONS & HONORS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 38 128 cm
+q
+.7 w
+1 J
+0 0 0 RG
+n 0 0 m 536 0 l S
+Q
+Q
+q
+1 0 0 1 38 103 cm
+q
+
+Q
+Q
+q
+1 0 0 1 38 81 cm
+q
+
+Q
+Q
+q
+1 0 0 1 38 70 cm
+q
+
+Q
+Q
+q
+1 0 0 1 38 59 cm
+q
+
+Q
+Q
+q
+1 0 0 1 38 37 cm
+q
+
+Q
+Q
+ 
+
+Q
+
+endstream
+endobj
+15 0 obj
+<<
+/Length 2349
+>>
+stream
+q
+0.0 -200 612 1200 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+q
+1 0 0 1 38 91.4 cm
+q
+BT
+1 0 0 1 0 23.5 Tm
+0.570625 Tw
+11 TL
+/F2-0 9.5 Tf
+0 0 0 rg
+(Languages \046 Tools\072) Tj
+/F3-0 9.5 Tf
+( Python\054 R\054 SQL\054 C\054 C\053\053\054 MATLAB\054 Pandas\054 NumPy\054 Scikit\055learn\054 FastAPI\054 Streamlit\054 Gradio\054 Docker\054 Kubernetes\054) Tj
+T*
+0 Tw
+2.31625 Tw
+(containers\054 Git\054 CI\057CD\054 infrastructure as code\054 REST APIs\054 API development\054 Azure\054 AWS\054 Amazon Bedrock\054 MCP servers\054 DSA\054) Tj
+T*
+0 Tw
+(distributed systems) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 38 58.4 cm
+q
+BT
+1 0 0 1 0 23.5 Tm
+-0.081033 Tw
+11 TL
+/F2-0 9.5 Tf
+0 0 0 rg
+(AI \057 ML\072) Tj
+/F3-0 9.5 Tf
+( artificial intelligence\054 PyTorch\054 Transformers\054 LSTM autoencoders\054 XGBoost\054 SHAP\054 recommender systems\054 LLM systems\054 RAG\054) Tj
+T*
+0 Tw
+2.440857 Tw
+(agent systems\054 agent workflows\054 AI agent orchestration\054 LangGraph\054 pgvector\054 knowledge graphs\054 multimodal AI\054 agent evaluation\054) Tj
+T*
+0 Tw
+(responsible AI) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 38 36.4 cm
+q
+BT
+1 0 0 1 0 12.5 Tm
+0.571933 Tw
+11 TL
+/F2-0 9.5 Tf
+0 0 0 rg
+(Engineering \046 Data\072) Tj
+/F3-0 9.5 Tf
+( cloud architecture\054 event\055driven architecture\054 data pipelines\054 data integration\054 data quality\054 domain modeling\054 legacy) Tj
+T*
+0 Tw
+(system integration\054 automated testing\054 regression testing\054 observability\054 security compliance\054 production delivery) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 38 25.4 cm
+q
+BT
+1 0 0 1 0 1.5 Tm
+11 TL
+/F2-0 9.5 Tf
+0 0 0 rg
+(Statistics\072) Tj
+/F3-0 9.5 Tf
+( Bayesian inference\054 GLMs \050Poisson\054 NB\051\054 MLR\054 ANOVA\054 hypothesis testing\054 bootstrapping\054 PCA\054 cross\055validation) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 38 14.4 cm
+q
+BT
+1 0 0 1 0 1.5 Tm
+11 TL
+/F2-0 9.5 Tf
+0 0 0 rg
+(Scientific Computing\072) Tj
+/F3-0 9.5 Tf
+( Numerical methods\054 PDEs\054 simulation\054 computational physics\054 CFD\054 quantum \046 statistical mechanics) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 38 -7.6 cm
+q
+BT
+1 0 0 1 0 12.5 Tm
+1.574389 Tw
+11 TL
+/F2-0 9.5 Tf
+0 0 0 rg
+(Certifications \046 Honors\072) Tj
+/F3-0 9.5 Tf
+( Azure MLOps \046 GenAI \050certified\051\073 AWS Analytics \046 ML \050certified\051\073 1st\054 CFD Analysis\054 SAE ISS ADC\073) Tj
+T*
+0 Tw
+(Co\055Head\054 Astronomy \046 Astrophysics Club) Tj
+T*
+ET
+Q
+Q
+Q
+
+endstream
 endobj
 xref
-0 11
+0 16
 0000000000 65535 f 
-0000000061 00000 n 
-0000000122 00000 n 
-0000000229 00000 n 
-0000000337 00000 n 
-0000000446 00000 n 
-0000000556 00000 n 
-0000000750 00000 n 
-0000000818 00000 n 
-0000001113 00000 n 
-0000001172 00000 n 
+0000000015 00000 n 
+0000000083 00000 n 
+0000000142 00000 n 
+0000000364 00000 n 
+0000015399 00000 n 
+0000015499 00000 n 
+0000015606 00000 n 
+0000015714 00000 n 
+0000015823 00000 n 
+0000015933 00000 n 
+0000016268 00000 n 
+0000016376 00000 n 
+0000016485 00000 n 
+0000016595 00000 n 
+0000028531 00000 n 
 trailer
 <<
-/ID 
-[<321f7882e86841ccf6096c41cb0bdf9c><321f7882e86841ccf6096c41cb0bdf9c>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 8 0 R
-/Root 7 0 R
-/Size 11
+/Size 16
+/Root 1 0 R
+/Info 10 0 R
+/ID [ <7774296dd181531fe48b31158fd77d4d> <7774296dd181531fe48b31158fd77d4d> ]
 >>
 startxref
-5800
+30933
 %%EOF
