@@ -67,7 +67,7 @@
     const steps = Array.isArray(visual.steps) ? visual.steps : [];
     return `<div class="project-visual-concept" aria-hidden="true">
       <span class="concept-label">${escapeHTML(visual.label || "PROJECT OVERVIEW")}</span>
-      <div class="concept-track">${steps.map((step, index) => `<span class="concept-step"><b>${String(index + 1).padStart(2, "0")}</b>${escapeHTML(step)}</span>`).join('<span class="concept-arrow">→</span>')}</div>
+      <div class="concept-track">${steps.map((step, index) => `<span class="concept-step"><b>${String(index + 1).padStart(2, "0")}</b>${escapeHTML(step)}</span>`).join('<span class="concept-arrow ico ico-right"></span>')}</div>
       <span class="concept-foot">ILLUSTRATIVE PROCESS OVERVIEW</span>
     </div>`;
   };
@@ -84,7 +84,7 @@
   };
 
   const linksMarkup = (links = [], className = "project-links") => links.length
-    ? `<div class="${className}">${links.map((link) => `<a href="${escapeHTML(link.href)}" target="_blank" rel="noopener noreferrer">${escapeHTML(link.label)} <span aria-hidden="true">↗</span></a>`).join("")}</div>`
+    ? `<div class="${className}">${links.map((link) => `<a href="${escapeHTML(link.href)}" target="_blank" rel="noopener noreferrer">${escapeHTML(link.label)} <span class="ico ico-out" aria-hidden="true"></span></a>`).join("")}</div>`
     : `<p class="link-status">No public repository or live demo was available to link.</p>`;
 
   const cardMarkup = (project, index) => `
@@ -98,8 +98,8 @@
         ${statsMarkup(project.stats, true)}
         ${tagsMarkup(project.methods)}
         <div class="project-card-actions">
-          <button class="details-button" type="button" data-project-id="${escapeHTML(project.id)}" aria-haspopup="dialog" aria-controls="project-dialog">Project details <span aria-hidden="true">↗</span></button>
-          ${project.links?.length ? `<a class="source-link" href="${escapeHTML(project.links[0].href)}" target="_blank" rel="noopener noreferrer">${escapeHTML(project.links[0].label)} <span aria-hidden="true">↗</span></a>` : ""}
+          <button class="details-button" type="button" data-project-id="${escapeHTML(project.id)}" aria-haspopup="dialog" aria-controls="project-dialog">Project details <span class="ico ico-out" aria-hidden="true"></span></button>
+          ${project.links?.length ? `<a class="source-link" href="${escapeHTML(project.links[0].href)}" target="_blank" rel="noopener noreferrer">${escapeHTML(project.links[0].label)} <span class="ico ico-out" aria-hidden="true"></span></a>` : ""}
         </div>
       </div>
     </article>`;
@@ -144,6 +144,9 @@
     const image = activeGalleryProject.images[activeGalleryIndex];
     imageViewerImage.src = image.src;
     imageViewerImage.alt = image.alt;
+    imageViewerImage.classList.remove("is-entering");
+    void imageViewerImage.offsetWidth;
+    imageViewerImage.classList.add("is-entering");
     imageViewerCaption.textContent = image.caption || "Project visual";
     imageViewerCount.textContent = `Image ${activeGalleryIndex + 1} of ${count}`;
     imageViewerOriginal.href = image.src;
@@ -237,17 +240,39 @@
     if (clearSearch) clearSearch.hidden = !query;
   };
 
+  // Previous and next follow the cards currently shown in the grid.
+  const stepMarkup = (projectId) => {
+    const ids = [...grid.querySelectorAll(".project-card:not([hidden])")].map((card) => card.dataset.projectId);
+    const at = ids.indexOf(projectId);
+    if (at < 0 || ids.length < 2) return "";
+    const button = (offset, label) => {
+      const target = orderedProjects.find((entry) => entry.id === ids[(at + offset + ids.length) % ids.length]);
+      return `<button type="button" class="detail-step" data-step-to="${escapeHTML(target.id)}"><span>${label}</span><strong>${escapeHTML(target.title)}</strong></button>`;
+    };
+    return `<nav class="detail-steps" aria-label="More projects">${button(-1, "Previous project")}${button(1, "Next project")}</nav>`;
+  };
+
+  dialogContent?.addEventListener("click", (event) => {
+    const step = event.target.closest("[data-step-to]");
+    if (!step) return;
+    const index = orderedProjects.findIndex((project) => project.id === step.dataset.stepTo);
+    dialogContent.innerHTML = detailMarkup(orderedProjects[index], index) + stepMarkup(step.dataset.stepTo);
+    dialog.querySelector(".dialog-inner").scrollTop = 0;
+    dialogClose?.focus();
+  });
+
   const openProject = (projectId, trigger) => {
     const index = orderedProjects.findIndex((project) => project.id === projectId);
     const project = orderedProjects[index];
     if (!project || !dialog || !dialogContent) return;
-    dialogContent.innerHTML = detailMarkup(project, index);
+    dialogContent.innerHTML = detailMarkup(project, index) + stepMarkup(projectId);
     returnFocus = trigger || document.activeElement;
     if (typeof dialog.showModal === "function") {
       dialog.showModal();
     } else {
       dialog.setAttribute("open", "");
     }
+    dialog.querySelector(".dialog-inner").scrollTop = 0;
     dialogClose?.focus();
   };
 
@@ -258,7 +283,19 @@
         item.classList.toggle("is-active", active);
         item.setAttribute("aria-pressed", String(active));
       });
-      applyFilters();
+      // Glide cards into their new places where the browser supports it.
+      if (!document.startViewTransition || window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        applyFilters();
+        return;
+      }
+      const cards = [...grid.querySelectorAll(".project-card")];
+      cards.forEach((card) => {
+        card.classList.remove("reveal", "is-revealed");
+        card.style.viewTransitionName = `card-${card.dataset.projectId}`;
+      });
+      document.startViewTransition(applyFilters).finished.finally(() => {
+        cards.forEach((card) => { card.style.viewTransitionName = ""; });
+      });
     });
   });
 
@@ -350,4 +387,25 @@
   }, true);
 
   renderProjects();
+
+  const featured = document.querySelector("#featured-list");
+  const featuredIds = ["evaluation-layer", "logiq", "csci-5612-exoplanets", "beyond-the-grid", "bubblebreak", "scenescript", "micro-adaptive-study", "will-it-chart", "ghosthunt", "uxposed"];
+  if (featured) {
+    featured.innerHTML = featuredIds.map((id) => projects.find((project) => project.id === id)).filter(Boolean).map((project, index) => `
+      <article class="feature-card${index < 4 ? " feature-card--lead" : ""}">
+        ${cardImageMarkup(project)}
+        <div class="feature-copy">
+          <p class="project-discipline">${project.id === "csci-5612-exoplanets" ? "CSCI 5612 · " : ""}${escapeHTML(project.discipline)}</p>
+          <h3>${escapeHTML(project.title)}</h3>
+          <p>${escapeHTML(project.summary)}</p>
+          ${index < 4 ? statsMarkup(project.stats, true) : ""}
+          <button class="details-button" type="button" data-project-id="${escapeHTML(project.id)}" aria-haspopup="dialog">Project details <span class="ico ico-out" aria-hidden="true"></span></button>
+          ${project.id === "csci-5612-exoplanets" ? linksMarkup(project.links) : ""}
+        </div>
+      </article>`).join("");
+    featured.addEventListener("click", (event) => {
+      const button = event.target.closest(".details-button");
+      if (button) openProject(button.dataset.projectId, button);
+    });
+  }
 })();

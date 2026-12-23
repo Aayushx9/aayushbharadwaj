@@ -88,22 +88,6 @@
     if (typeof mobileQuery.addEventListener === "function") mobileQuery.addEventListener("change", onBreakpointChange);
     else mobileQuery.addListener(onBreakpointChange);
 
-    const navLinks = [...nav.querySelectorAll("a[href^='#']")];
-    const sections = navLinks.map((link) => document.querySelector(link.getAttribute("href"))).filter(Boolean);
-    if ("IntersectionObserver" in window) {
-      const observer = new IntersectionObserver((entries) => {
-        entries.forEach((entry) => {
-          if (!entry.isIntersecting) return;
-          navLinks.forEach((link) => {
-            const active = link.getAttribute("href") === `#${entry.target.id}`;
-            link.classList.toggle("is-active", active);
-            if (active) link.setAttribute("aria-current", "location");
-            else link.removeAttribute("aria-current");
-          });
-        });
-      }, { rootMargin: "-30% 0px -60%", threshold: 0 });
-      sections.forEach((section) => observer.observe(section));
-    }
   };
 
   const updateScrollUI = () => {
@@ -113,9 +97,57 @@
     header?.classList.toggle("is-scrolled", window.scrollY > 16);
   };
 
+  const spyLinks = [...document.querySelectorAll(".primary-nav a[href^='#']")];
+  const markActiveSection = () => {
+    const atEnd = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 4;
+    let current = null;
+    spyLinks.forEach((link) => {
+      const section = document.querySelector(link.getAttribute("href"));
+      if (section && (atEnd || section.getBoundingClientRect().top <= window.innerHeight * 0.4)) current = link;
+    });
+    spyLinks.forEach((link) => {
+      link.classList.toggle("is-active", link === current);
+      if (link === current) link.setAttribute("aria-current", "location");
+      else link.removeAttribute("aria-current");
+    });
+  };
+
+  let ticking = false;
+  const onScroll = () => {
+    if (ticking) return;
+    ticking = true;
+    requestAnimationFrame(() => { updateScrollUI(); markActiveSection(); ticking = false; });
+  };
+
   setupNavigation();
-  updateScrollUI();
-  window.addEventListener("scroll", updateScrollUI, { passive: true });
-  window.addEventListener("resize", updateScrollUI, { passive: true });
+  onScroll();
+  window.addEventListener("scroll", onScroll, { passive: true });
+  window.addEventListener("resize", onScroll, { passive: true });
   if (year) year.textContent = String(new Date().getFullYear());
+
+  // Scroll reveals. Content is visible by default: only elements still below
+  // the fold are hidden, and only when motion is welcome.
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (reduceMotion || !("IntersectionObserver" in window)) return;
+
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.filter((entry) => entry.isIntersecting).forEach((entry, order) => {
+      const element = entry.target;
+      revealObserver.unobserve(element);
+      const delay = Math.min(order, 5) * 90;
+      element.style.transitionDelay = `${delay}ms`;
+      element.classList.add("is-revealed");
+      // Hand the element back to its own hover transitions afterwards.
+      setTimeout(() => {
+        element.classList.remove("reveal", "is-revealed");
+        element.style.transitionDelay = "";
+      }, delay + 800);
+    });
+  }, { rootMargin: "0px 0px -8% 0px" });
+
+  document.querySelectorAll(".timeline-item, .story, .feature-card, .skill-row, .section-heading, .project-controls, .project-card, .research-intro, .role-card, .education-card, .recognition-list li, .toolkit-group, .contact-layout > div").forEach((element) => {
+    if (element.getBoundingClientRect().top < window.innerHeight) return;
+    element.classList.add("reveal");
+    revealObserver.observe(element);
+  });
 })();

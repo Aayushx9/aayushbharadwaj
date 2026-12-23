@@ -749,7 +749,7 @@ window.PORTFOLIO_PROJECTS = [
     summary: "Thesis work on blackbody-radiation inversion using COBE/FIRAS data, numerical methods, and statistical modeling to study the CMB dipole.",
     contribution: "The supplied resume identifies this as MSc thesis research. The thesis document and computational artifacts are not present in the portfolio folder or accessible public repository list.",
     methods: ["COBE/FIRAS data", "Blackbody radiation inversion", "Numerical methods", "Statistical modeling"],
-    stats: [],
+    stats: [{ value: "408.5 km/s", label: "derived observer velocity" }],
     visual: { label: "THESIS ANALYSIS", steps: ["COBE / FIRAS", "Spectrum", "Inversion", "Dipole estimate"] },
     images: [{
       src: "./assets/images/projects/cmb-firas-analysis.svg",
@@ -758,7 +758,7 @@ window.PORTFOLIO_PROJECTS = [
     }],
     links: [],
     sections: [
-      { heading: "Evidence note", body: "The resume describes blackbody-radiation inversion and statistical modeling and reports an observer-velocity estimate. The thesis/report was not available to verify the derivation or uncertainty, so the numerical result is omitted." }
+      { heading: "Evidence note", body: "The resume describes blackbody-radiation inversion and statistical modeling and reports an observer-velocity estimate. The thesis/report was not available to verify the derivation or uncertainty; the velocity shown is as reported in the resume." }
     ],
     sourceNote: "Thesis scope is supported by the supplied resume; the underlying thesis and results files were not available."
   }
